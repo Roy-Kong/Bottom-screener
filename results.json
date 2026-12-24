@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T15:17",
-  "as_of_date": "20261209",
-  "universe_size": 0,
-  "scored": 0,
+  "generated_at": "2026-12-24T14:54",
+  "as_of_date": "20261224",
+  "universe_size": 2775,
+  "scored": 37,
   "params": {
     "ohlcv_lookback": 130,
     "accum_window": 40,
@@ -27,5 +27,4246 @@
     "rsi_reversal": "RSI 반등",
     "macd_cross": "MACD 골든크로스"
   },
-  "results": []
+  "results": [
+    {
+      "ticker": "097950",
+      "name": "CJ제일제당",
+      "tier": "pass",
+      "score": 87.9,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 100.0,
+        "accumulation": 91.3,
+        "short_covering": 55.1,
+        "pbr_low": 90.6,
+        "dividend_yield": 94.3,
+        "relative_strength": 88.3,
+        "volatility_squeeze": 85.7
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9222254714018043
+        },
+        "accumulation": {
+          "net_buy_krw": 32319533000.0,
+          "intensity_pct": 1.158596947384211,
+          "price_change_pct": 1.5029522275899154
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.08001708984375,
+          "max_ratio_3m_pct": 0.91015625,
+          "pct_of_max": 8.791577253218884
+        },
+        "pbr_low": {
+          "pbr": 0.42,
+          "percentile": 9.433962264150944,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 3.22,
+          "percentile": 94.33962264150944
+        },
+        "relative_strength": {
+          "stock_ret_pct": 1.5029522275899154,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 15.31970676994544,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 7.166765815342028,
+          "percentile": 14.285714285714286
+        }
+      },
+      "turnaround_score": 38.2,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 82.8,
+        "short_term_breakout": 81.0,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7655382288611556
+        },
+        "ma_breakout": {
+          "close": 185300.0,
+          "ma20": 186940.0,
+          "ma60": 181853.33333333334,
+          "close_vs_ma60_pct": 1.895300241953217,
+          "ma20_vs_ma60_pct": 2.7971258889947888
+        },
+        "short_term_breakout": {
+          "close": 185300.0,
+          "high60": 192600.0,
+          "pct_of_high60": 96.2097611630322
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -0.7358296247260143,
+          "rs_prior10_pct": -13.419271275020318,
+          "benchmark": "sector:1027",
+          "accel_pct": 12.683441650294302
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -12261725.0,
+          "prior40_avg_krw": 807988325.0,
+          "ratio": -0.015175621504184483
+        }
+      },
+      "status": "watching",
+      "close": 185300,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 7721173050,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.65,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 92%로 크게 줄었습니다. 배당수익률이 3.2%로 최근 5년 대비 상위 6% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 323억원(유통시총의 1.2%)을 순매수했고, 그동안 주가는 +1.5%로 조용했습니다. PBR이 0.42배로 최근 5년 밴드 하위 9% 구간입니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 +1.5%로 업종지수보다 +15.3%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 14%로 가격이 좁게 눌려 있습니다. 공매도잔고비중이 3개월 최고 0.91%에서 0.08%로 줄었습니다.",
+        "turnaround": "상대강도가 이전 10일 -13.4%p에서 최근 10일 -0.7%p로 +12.7%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +2.8% 위로 정배열이고, 종가는 60일 이평선을 +1.9% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 96%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "003670",
+      "name": "포스코퓨처엠",
+      "tier": "pass",
+      "score": 75.3,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 56.5,
+        "accumulation": 91.3,
+        "short_covering": 11.7,
+        "pbr_low": 77.4,
+        "dividend_yield": null,
+        "relative_strength": 79.4,
+        "volatility_squeeze": 94.3
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9300347700358028
+        },
+        "accumulation": {
+          "net_buy_krw": 106403721550.0,
+          "intensity_pct": 0.7103742891917003,
+          "price_change_pct": -2.0493956910141886
+        },
+        "short_covering": {
+          "current_ratio_pct": 4.05078125,
+          "max_ratio_3m_pct": 4.46875,
+          "pct_of_max": 90.64685314685315
+        },
+        "pbr_low": {
+          "pbr": 4.0,
+          "percentile": 22.641509433962263,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.14,
+          "percentile": 61.904761904761905
+        },
+        "relative_strength": {
+          "stock_ret_pct": -2.0493956910141886,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 11.767358851341337,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 13.204904956581128,
+          "percentile": 5.714285714285714
+        }
+      },
+      "turnaround_score": 8.1,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 55.9,
+        "short_term_breakout": 11.7,
+        "relative_strength_accel": 0.2,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.8899228773946244
+        },
+        "ma_breakout": {
+          "close": 168400.0,
+          "ma20": 181145.0,
+          "ma60": 175078.33333333334,
+          "close_vs_ma60_pct": -3.8144830409245443,
+          "ma20_vs_ma60_pct": 3.4651156149152227
+        },
+        "short_term_breakout": {
+          "close": 168400.0,
+          "high60": 204500.0,
+          "pct_of_high60": 82.34718826405867
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -8.41806785485506,
+          "rs_prior10_pct": 1.548220985041593,
+          "benchmark": "sector:1027",
+          "accel_pct": -9.966288839896652
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -9043032212.5,
+          "prior40_avg_krw": 2660093038.75,
+          "ratio": -3.399517265286855
+        }
+      },
+      "status": "watching",
+      "close": 168400,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 44446906600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.11,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "볼린저밴드폭이 최근 구간 중 하위 6%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 1,064억원(유통시총의 0.7%)을 순매수했고, 그동안 주가는 -2.0%로 조용했습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 -2.0%로 업종지수보다 +11.8%p 선방했습니다. PBR이 4.00배로 최근 5년 밴드 하위 23% 구간입니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 93%로 크게 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +3.5% 위로 정배열이고, 종가는 60일 이평선을 -3.8% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "006360",
+      "name": "GS건설",
+      "tier": "pass",
+      "score": 70.8,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 100.0,
+        "accumulation": 76.6,
+        "short_covering": 81.9,
+        "pbr_low": 20.8,
+        "dividend_yield": null,
+        "relative_strength": 97.1,
+        "volatility_squeeze": 64.8
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.6811308275416496
+        },
+        "accumulation": {
+          "net_buy_krw": 71049257275.0,
+          "intensity_pct": 2.5310799011918204,
+          "price_change_pct": 6.0658578856152445
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.91015625,
+          "max_ratio_3m_pct": 2.640625,
+          "pct_of_max": 34.467455621301774
+        },
+        "pbr_low": {
+          "pbr": 0.49,
+          "percentile": 79.24528301886792,
+          "sector_name": "건설",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 1.8,
+          "percentile": 35.714285714285715
+        },
+        "relative_strength": {
+          "stock_ret_pct": 6.0658578856152445,
+          "index_ret_pct": -12.76517922457936,
+          "excess_pct": 18.831037110194604,
+          "benchmark": "sector:1018"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 21.213966830139615,
+          "percentile": 35.23809523809524
+        }
+      },
+      "turnaround_score": 26.7,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 93.7,
+        "short_term_breakout": 83.1,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 22.7,
+        "rsi_reversal": 0.0,
+        "macd_cross": 27.5
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5582018232524273
+        },
+        "ma_breakout": {
+          "close": 32800.0,
+          "ma20": 30535.0,
+          "ma60": 29863.333333333332,
+          "close_vs_ma60_pct": 9.833686795401277,
+          "ma20_vs_ma60_pct": 2.24913494809689
+        },
+        "short_term_breakout": {
+          "close": 32800.0,
+          "high60": 33950.0,
+          "pct_of_high60": 96.61266568483063
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -4.144103724838799,
+          "rs_prior10_pct": 11.193980167322026,
+          "benchmark": "sector:1018",
+          "accel_pct": -15.338083892160824
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 1492532137.5,
+          "prior40_avg_krw": 1776231431.875,
+          "ratio": 0.8402802195232378
+        }
+      },
+      "status": "watching",
+      "close": 32800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 23700443600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.21,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 68%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 업종지수는 -12.8%인데 이 종목은 +6.1%로 업종지수보다 +18.8%p 선방했습니다. 공매도잔고비중이 3개월 최고 2.64%에서 0.91%로 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 710억원(유통시총의 2.5%)을 순매수했고, 그동안 주가는 +6.1%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 35%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +2.2% 위로 정배열이고, 종가는 60일 이평선을 +9.8% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 97%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "090430",
+      "name": "아모레퍼시픽",
+      "tier": "pass",
+      "score": 70.6,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 82.6,
+        "accumulation": 69.6,
+        "short_covering": 35.0,
+        "pbr_low": 62.3,
+        "dividend_yield": null,
+        "relative_strength": 96.1,
+        "volatility_squeeze": 86.7
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.8721597676330692
+        },
+        "accumulation": {
+          "net_buy_krw": 64749314100.0,
+          "intensity_pct": 0.8211890945541984,
+          "price_change_pct": 4.620938628158844
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.5498046875,
+          "max_ratio_3m_pct": 1.0302734375,
+          "pct_of_max": 53.3649289099526
+        },
+        "pbr_low": {
+          "pbr": 1.74,
+          "percentile": 37.735849056603776,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.9,
+          "percentile": 81.13207547169812
+        },
+        "relative_strength": {
+          "stock_ret_pct": 4.620938628158844,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 18.43769317051437,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 9.003694844218286,
+          "percentile": 13.333333333333334
+        }
+      },
+      "turnaround_score": 34.7,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 72.9,
+        "short_term_breakout": 56.0,
+        "relative_strength_accel": 99.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.6324084751079586
+        },
+        "ma_breakout": {
+          "close": 134800.0,
+          "ma20": 140130.0,
+          "ma60": 135365.0,
+          "close_vs_ma60_pct": -0.4173900195767,
+          "ma20_vs_ma60_pct": 3.520112288996417
+        },
+        "short_term_breakout": {
+          "close": 134800.0,
+          "high60": 147800.0,
+          "pct_of_high60": 91.2043301759134
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -4.836839360821821,
+          "rs_prior10_pct": -14.645864452007961,
+          "benchmark": "sector:1027",
+          "accel_pct": 9.809025091186141
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -862947481.25,
+          "prior40_avg_krw": 1618732852.5,
+          "ratio": -0.5331006162735552
+        }
+      },
+      "status": "watching",
+      "close": 134800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 21599610600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.23,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 +4.6%로 업종지수보다 +18.4%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 13%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 87%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 647억원(유통시총의 0.8%)을 순매수했고, 그동안 주가는 +4.6%로 조용했습니다. PBR이 1.74배로 최근 5년 밴드 하위 38% 구간입니다.",
+        "turnaround": "상대강도가 이전 10일 -14.6%p에서 최근 10일 -4.8%p로 +9.8%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +3.5% 위로 정배열이고, 종가는 60일 이평선을 -0.4% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 91%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "004020",
+      "name": "현대제철",
+      "tier": "pass",
+      "score": 69.7,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 87.0,
+        "accumulation": 78.3,
+        "short_covering": 31.8,
+        "pbr_low": 75.5,
+        "dividend_yield": null,
+        "relative_strength": 94.4,
+        "volatility_squeeze": 27.6
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.7602101499020346
+        },
+        "accumulation": {
+          "net_buy_krw": 41555301950.0,
+          "intensity_pct": 0.985449784681747,
+          "price_change_pct": 3.9518900343642693
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.27001953125,
+          "max_ratio_3m_pct": 0.64013671875,
+          "pct_of_max": 42.1815408085431
+        },
+        "pbr_low": {
+          "pbr": 0.19,
+          "percentile": 24.528301886792452,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 1.82,
+          "percentile": 18.867924528301888
+        },
+        "relative_strength": {
+          "stock_ret_pct": 3.9518900343642693,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 17.768644576719794,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 23.234666379821775,
+          "percentile": 72.38095238095238
+        }
+      },
+      "turnaround_score": 45.2,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 97.6,
+        "relative_strength_accel": 46.8,
+        "accumulation_accel": 58.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.8272715564192861
+        },
+        "ma_breakout": {
+          "close": 31600.0,
+          "ma20": 29422.5,
+          "ma60": 28510.0,
+          "close_vs_ma60_pct": 10.838302350052613,
+          "ma20_vs_ma60_pct": 3.20063135741845
+        },
+        "short_term_breakout": {
+          "close": 31600.0,
+          "high60": 31750.0,
+          "pct_of_high60": 99.5275590551181
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 3.9689799517441227,
+          "rs_prior10_pct": 4.618494896132752,
+          "benchmark": "sector:1027",
+          "accel_pct": -0.6495149443886294
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 1423484250.0,
+          "prior40_avg_krw": 1038882548.75,
+          "ratio": 1.3702071054256892
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 31600,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 12104269400,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.41,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, 거래량 고갈)와 턴어라운드 신호(이평선 돌파, 단기 고점 돌파)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 +4.0%로 업종지수보다 +17.8%p 선방했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 76%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 416억원(유통시총의 1.0%)을 순매수했고, 그동안 주가는 +4.0%로 조용했습니다. PBR이 0.19배로 최근 5년 밴드 하위 25% 구간입니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +3.2% 위로 정배열이고, 종가는 60일 이평선을 +10.8% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 100%까지 올라왔습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 137%로 매집이 강해졌습니다."
+      }
+    },
+    {
+      "ticker": "323410",
+      "name": "카카오뱅크",
+      "tier": "pass",
+      "score": 68.8,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 91.3,
+        "accumulation": 69.5,
+        "short_covering": 44.0,
+        "pbr_low": 79.2,
+        "dividend_yield": 84.6,
+        "relative_strength": 79.1,
+        "volatility_squeeze": 34.3
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.8270914781651628
+        },
+        "accumulation": {
+          "net_buy_krw": 80137767950.0,
+          "intensity_pct": 0.7709009190603189,
+          "price_change_pct": 8.009708737864084
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.099609375,
+          "max_ratio_3m_pct": 1.7900390625,
+          "pct_of_max": 61.42935079105292
+        },
+        "pbr_low": {
+          "pbr": 1.6,
+          "percentile": 20.754716981132077,
+          "sector_name": "금융",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 2.04,
+          "percentile": 84.61538461538461
+        },
+        "relative_strength": {
+          "stock_ret_pct": 8.009708737864084,
+          "index_ret_pct": -3.6197729708357995,
+          "excess_pct": 11.629481708699885,
+          "benchmark": "sector:1021"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 11.93634706476002,
+          "percentile": 65.71428571428571
+        }
+      },
+      "turnaround_score": 38.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 95.1,
+        "short_term_breakout": 69.8,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.8371140500190128
+        },
+        "ma_breakout": {
+          "close": 21800.0,
+          "ma20": 22175.0,
+          "ma60": 20958.5,
+          "close_vs_ma60_pct": 4.015077414891333,
+          "ma20_vs_ma60_pct": 5.804327599780518
+        },
+        "short_term_breakout": {
+          "close": 21800.0,
+          "high60": 23200.0,
+          "pct_of_high60": 93.96551724137932
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -0.3091440995344197,
+          "rs_prior10_pct": -11.38468297036428,
+          "benchmark": "sector:1021",
+          "accel_pct": 11.07553887082986
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 938970981.25,
+          "prior40_avg_krw": 2003444198.75,
+          "ratio": 0.46867837987993277
+        }
+      },
+      "status": "watching",
+      "close": 21800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 10819710600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.46,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 83%로 크게 줄었습니다. 배당수익률이 2.0%로 최근 5년 대비 상위 15% 구간입니다. PBR이 1.60배로 최근 5년 밴드 하위 21% 구간입니다. 9~48일 전(최근8일 제외) 업종지수는 -3.6%인데 이 종목은 +8.0%로 업종지수보다 +11.6%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 801억원(유통시총의 0.8%)을 순매수했고, 그동안 주가는 +8.0%로 조용했습니다.",
+        "turnaround": "상대강도가 이전 10일 -11.4%p에서 최근 10일 -0.3%p로 +11.1%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +5.8% 위로 정배열이고, 종가는 60일 이평선을 +4.0% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 94%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "068760",
+      "name": "셀트리온제약",
+      "tier": "pass",
+      "score": 68.8,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 60.9,
+        "accumulation": 71.4,
+        "short_covering": 25.0,
+        "pbr_low": 88.7,
+        "dividend_yield": 28.6,
+        "relative_strength": 91.8,
+        "volatility_squeeze": 87.6
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9456437334989906
+        },
+        "accumulation": {
+          "net_buy_krw": 11218873050.0,
+          "intensity_pct": 0.6170062280651246,
+          "price_change_pct": 6.000000000000005
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.04998779296875,
+          "max_ratio_3m_pct": 0.2099609375,
+          "pct_of_max": 23.808139534883722
+        },
+        "pbr_low": {
+          "pbr": 4.43,
+          "percentile": 11.320754716981131,
+          "sector_name": "제약",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.46,
+          "percentile": 28.571428571428573
+        },
+        "relative_strength": {
+          "stock_ret_pct": 6.000000000000005,
+          "index_ret_pct": -10.70452412039542,
+          "excess_pct": 16.704524120395426,
+          "benchmark": "sector:2066"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 8.844536993323942,
+          "percentile": 12.380952380952381
+        }
+      },
+      "turnaround_score": 29.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 89.4,
+        "short_term_breakout": 69.1,
+        "relative_strength_accel": 61.3,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7396827506497247
+        },
+        "ma_breakout": {
+          "close": 40950.0,
+          "ma20": 41387.5,
+          "ma60": 39800.833333333336,
+          "close_vs_ma60_pct": 2.8872929796277234,
+          "ma20_vs_ma60_pct": 3.9865161952220367
+        },
+        "short_term_breakout": {
+          "close": 40950.0,
+          "high60": 43650.0,
+          "pct_of_high60": 93.81443298969072
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -1.043654955877793,
+          "rs_prior10_pct": -3.3063593215479026,
+          "benchmark": "sector:2066",
+          "accel_pct": 2.2627043656701096
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -163025037.5,
+          "prior40_avg_krw": 280471826.25,
+          "ratio": -0.5812528113062122
+        }
+      },
+      "status": "watching",
+      "close": 40950,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 2627515800,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 1.9,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -10.7%인데 이 종목은 +6.0%로 업종지수보다 +16.7%p 선방했습니다. PBR이 4.43배로 최근 5년 밴드 하위 11% 구간입니다. 이 업종은 장부가치가 실질 가치를 충분히 반영하지 못할 수 있어 PBR 해석에 주의가 필요합니다. 볼린저밴드폭이 최근 구간 중 하위 12%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 112억원(유통시총의 0.6%)을 순매수했고, 그동안 주가는 +6.0%로 조용했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 95%로 크게 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +4.0% 위로 정배열이고, 종가는 60일 이평선을 +2.9% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 94%까지 올라왔습니다. 상대강도가 이전 10일 -3.3%p에서 최근 10일 -1.0%p로 +2.3%p 가속됐습니다."
+      }
+    },
+    {
+      "ticker": "352820",
+      "name": "하이브",
+      "tier": "pass",
+      "score": 68.5,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 91.3,
+        "short_covering": 20.9,
+        "pbr_low": 81.1,
+        "dividend_yield": null,
+        "relative_strength": 53.1,
+        "volatility_squeeze": 74.3
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.0735067985887268
+        },
+        "accumulation": {
+          "net_buy_krw": 150765148200.0,
+          "intensity_pct": 1.978210720232349,
+          "price_change_pct": 1.379310344827589
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.51953125,
+          "max_ratio_3m_pct": 1.849609375,
+          "pct_of_max": 82.15417106652588
+        },
+        "pbr_low": {
+          "pbr": 2.49,
+          "percentile": 18.867924528301888,
+          "sector_name": "오락·문화",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.26,
+          "percentile": 51.724137931034484
+        },
+        "relative_strength": {
+          "stock_ret_pct": 1.379310344827589,
+          "index_ret_pct": 0.14681279661308277,
+          "excess_pct": 1.2324975482145062,
+          "benchmark": "sector:1047"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 15.320876383040519,
+          "percentile": 25.714285714285715
+        }
+      },
+      "turnaround_score": 30.1,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 97.6,
+        "short_term_breakout": 62.6,
+        "relative_strength_accel": 59.5,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5225280194431794
+        },
+        "ma_breakout": {
+          "close": 176800.0,
+          "ma20": 179000.0,
+          "ma60": 169146.66666666666,
+          "close_vs_ma60_pct": 4.524672867728211,
+          "ma20_vs_ma60_pct": 5.825319249566458
+        },
+        "short_term_breakout": {
+          "close": 176800.0,
+          "high60": 191100.0,
+          "pct_of_high60": 92.51700680272108
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 1.500462526513613,
+          "rs_prior10_pct": -0.39754924790128543,
+          "benchmark": "sector:1047",
+          "accel_pct": 1.8980117744148983
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -919447893.75,
+          "prior40_avg_krw": 3769128705.0,
+          "ratio": -0.24394176100441758
+        }
+      },
+      "status": "watching",
+      "close": 176800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 31251698400,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.16,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 1,508억원(유통시총의 2.0%)을 순매수했고, 그동안 주가는 +1.4%로 조용했습니다. PBR이 2.49배로 최근 5년 밴드 하위 19% 구간입니다. 이 업종은 장부가치가 실질 가치를 충분히 반영하지 못할 수 있어 PBR 해석에 주의가 필요합니다. 볼린저밴드폭이 최근 구간 중 하위 26%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 업종지수는 +0.1%인데 이 종목은 +1.4%로 업종지수보다 +1.2%p 선방했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +5.8% 위로 정배열이고, 종가는 60일 이평선을 +4.5% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 93%까지 올라왔습니다. 상대강도가 이전 10일 -0.4%p에서 최근 10일 +1.5%p로 +1.9%p 가속됐습니다."
+      }
+    },
+    {
+      "ticker": "389260",
+      "name": "대명에너지",
+      "tier": "pass",
+      "score": 68.4,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 21.7,
+        "accumulation": 77.3,
+        "short_covering": 34.7,
+        "pbr_low": 96.0,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 58.1
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.5988858029733704
+        },
+        "accumulation": {
+          "net_buy_krw": 2445806295.0,
+          "intensity_pct": 1.0067309886177,
+          "price_change_pct": 16.36363636363636
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.93017578125,
+          "max_ratio_3m_pct": 1.4501953125,
+          "pct_of_max": 64.14141414141415
+        },
+        "pbr_low": {
+          "pbr": 1.32,
+          "percentile": 4.0,
+          "sector_name": "건설",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 16.36363636363636,
+          "index_ret_pct": -9.943422913719946,
+          "excess_pct": 26.307059277356302,
+          "benchmark": "sector:2026"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 26.908506018686275,
+          "percentile": 41.904761904761905
+        }
+      },
+      "turnaround_score": 62.5,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 44.6,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.21769417879923636
+        },
+        "ma_breakout": {
+          "close": 13560.0,
+          "ma20": 13083.5,
+          "ma60": 12608.833333333334,
+          "close_vs_ma60_pct": 7.543653258958662,
+          "ma20_vs_ma60_pct": 3.7645565939222454
+        },
+        "short_term_breakout": {
+          "close": 13560.0,
+          "high60": 15250.0,
+          "pct_of_high60": 88.91803278688525
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 11.798047524519994,
+          "rs_prior10_pct": 0.8483126296497723,
+          "benchmark": "sector:2026",
+          "accel_pct": 10.949734894870222
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 254806624.375,
+          "prior40_avg_krw": 61145157.375,
+          "ratio": 4.167241288010504
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 13560,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 3076377540,
+        "unstable_days_20d": 1,
+        "unstable": false,
+        "market_impact_pct": 1.63,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, PBR 역사적 저점)와 턴어라운드 신호(이평선 돌파, 상대강도 가속)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -9.9%인데 이 종목은 +16.4%로 업종지수보다 +26.3%p 선방했습니다. PBR이 1.32배로 최근 5년 밴드 하위 4% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 24억원(유통시총의 1.0%)을 순매수했고, 그동안 주가는 +16.4%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 42%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +3.8% 위로 정배열이고, 종가는 60일 이평선을 +7.5% 돌파했습니다. 상대강도가 이전 10일 +0.8%p에서 최근 10일 +11.8%p로 +10.9%p 가속됐습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 417%로 매집이 강해졌습니다."
+      }
+    },
+    {
+      "ticker": "332570",
+      "name": "PS일렉트로닉스",
+      "tier": "pass",
+      "score": 68.0,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 100.0,
+        "accumulation": 81.8,
+        "short_covering": 22.5,
+        "pbr_low": 20.8,
+        "dividend_yield": null,
+        "relative_strength": 97.6,
+        "volatility_squeeze": 75.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.5387708569143344
+        },
+        "accumulation": {
+          "net_buy_krw": 3691124145.0,
+          "intensity_pct": 0.9980816719130065,
+          "price_change_pct": 5.508474576271194
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.6904296875,
+          "max_ratio_3m_pct": 2.060546875,
+          "pct_of_max": 82.03791469194313
+        },
+        "pbr_low": {
+          "pbr": 2.51,
+          "percentile": 79.24528301886792,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": 0.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": 5.508474576271194,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 19.023507575537877,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 27.76844854689804,
+          "percentile": 24.761904761904763
+        }
+      },
+      "turnaround_score": 42.4,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 69.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 34.2,
+        "relative_strength_accel": 72.8,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 2.034907295979126
+        },
+        "ma_breakout": {
+          "close": 8050.0,
+          "ma20": 7510.5,
+          "ma60": 7158.0,
+          "close_vs_ma60_pct": 12.461581447331657,
+          "ma20_vs_ma60_pct": 4.924559932942162
+        },
+        "short_term_breakout": {
+          "close": 8050.0,
+          "high60": 9270.0,
+          "pct_of_high60": 86.83926645091694
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 11.18125332168316,
+          "rs_prior10_pct": 6.617351349620582,
+          "benchmark": "sector:2072",
+          "accel_pct": 4.563901972062578
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -336126135.0,
+          "prior40_avg_krw": 92278103.625,
+          "ratio": -3.642534055163837
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 8050,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 8969040325,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.56,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(거래량 고갈, 상대강도)와 턴어라운드 신호(이평선 돌파, 상대강도 가속)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 54%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +5.5%로 업종지수보다 +19.0%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 37억원(유통시총의 1.0%)을 순매수했고, 그동안 주가는 +5.5%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 25%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +4.9% 위로 정배열이고, 종가는 60일 이평선을 +12.5% 돌파했습니다. 상대강도가 이전 10일 +6.6%p에서 최근 10일 +11.2%p로 +4.6%p 가속됐습니다. 최근 8일 거래량이 이전 40일 평균 대비 203%로 늘었습니다."
+      }
+    },
+    {
+      "ticker": "196170",
+      "name": "알테오젠",
+      "tier": "pass",
+      "score": 66.9,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 60.9,
+        "accumulation": 63.9,
+        "short_covering": 100.0,
+        "pbr_low": 58.5,
+        "dividend_yield": 100.0,
+        "relative_strength": 10.4,
+        "volatility_squeeze": 99.0
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9568143145804531
+        },
+        "accumulation": {
+          "net_buy_krw": 160654731000.0,
+          "intensity_pct": 1.3079612542374233,
+          "price_change_pct": -23.472803347280337
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.39990234375,
+          "max_ratio_3m_pct": 2.66015625,
+          "pct_of_max": 15.033039647577093
+        },
+        "pbr_low": {
+          "pbr": 30.51,
+          "percentile": 41.509433962264154,
+          "sector_name": "일반서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.19,
+          "percentile": 100.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": -23.472803347280337,
+          "index_ret_pct": -7.628164075213395,
+          "excess_pct": -15.84463927206694,
+          "benchmark": "sector:2012"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 13.015158993648884,
+          "percentile": 0.9523809523809523
+        }
+      },
+      "turnaround_score": 16.4,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 0.0,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 53.9,
+        "accumulation_accel": 20.1,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5832962704378721
+        },
+        "ma_breakout": {
+          "close": 176300.0,
+          "ma20": 182450.0,
+          "ma60": 200435.0,
+          "close_vs_ma60_pct": -12.04131015042283,
+          "ma20_vs_ma60_pct": -8.972983760321302
+        },
+        "short_term_breakout": {
+          "close": 176300.0,
+          "high60": 265000.0,
+          "pct_of_high60": 66.52830188679245
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -4.834823543651612,
+          "rs_prior10_pct": -5.606042902169461,
+          "benchmark": "sector:2012",
+          "accel_pct": 0.7712193585178495
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 3218757300.0,
+          "prior40_avg_krw": 4016368275.0,
+          "ratio": 0.8014099005898556
+        }
+      },
+      "status": "watching",
+      "close": 176300,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 56235909550,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.09,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "공매도잔고비중이 3개월 최고 2.66%에서 0.40%로 줄었습니다. 배당수익률이 0.2%로 최근 5년 대비 상위 0% 구간입니다. 볼린저밴드폭이 최근 구간 중 하위 1%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 1,607억원(유통시총의 1.3%)을 순매수했고, 그동안 주가는 -23.5%로 조용했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 96%로 크게 줄었습니다. PBR이 30.51배로 최근 5년 밴드 하위 42% 구간입니다.",
+        "turnaround": "상대강도가 이전 10일 -5.6%p에서 최근 10일 -4.8%p로 +0.8%p 가속됐습니다."
+      }
+    },
+    {
+      "ticker": "476060",
+      "name": "온코닉테라퓨틱스",
+      "tier": "pass",
+      "score": 65.8,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 81.8,
+        "accumulation": 60.2,
+        "short_covering": 47.1,
+        "pbr_low": 61.1,
+        "dividend_yield": null,
+        "relative_strength": 55.9,
+        "volatility_squeeze": 97.1
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.6302587785953826
+        },
+        "accumulation": {
+          "net_buy_krw": 3015485090.0,
+          "intensity_pct": 0.5132064023309312,
+          "price_change_pct": -5.266955266955264
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.080078125,
+          "max_ratio_3m_pct": 1.8203125,
+          "pct_of_max": 59.33476394849786
+        },
+        "pbr_low": {
+          "pbr": 7.97,
+          "percentile": 38.888888888888886,
+          "sector_name": "일반서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": -5.266955266955264,
+          "index_ret_pct": -7.628164075213395,
+          "excess_pct": 2.3612088082581306,
+          "benchmark": "sector:2012"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 13.37370680949579,
+          "percentile": 2.857142857142857
+        }
+      },
+      "turnaround_score": 11.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 64.7,
+        "short_term_breakout": 6.4,
+        "relative_strength_accel": 14.8,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.9550216699178352
+        },
+        "ma_breakout": {
+          "close": 12940.0,
+          "ma20": 12861.5,
+          "ma60": 12750.0,
+          "close_vs_ma60_pct": 1.4901960784313726,
+          "ma20_vs_ma60_pct": 0.8745098039215686
+        },
+        "short_term_breakout": {
+          "close": 12940.0,
+          "high60": 15920.0,
+          "pct_of_high60": 81.28140703517587
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -0.10791396262319619,
+          "rs_prior10_pct": 6.932089231941063,
+          "benchmark": "sector:2012",
+          "accel_pct": -7.040003194564259
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -74954736.875,
+          "prior40_avg_krw": 75387127.25,
+          "ratio": -0.9942644004252066
+        }
+      },
+      "status": "watching",
+      "close": 12940,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 3797074780,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 1.32,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "볼린저밴드폭이 최근 구간 중 하위 3%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 63%로 크게 줄었습니다. PBR이 7.97배로 최근 5년 밴드 하위 39% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 30억원(유통시총의 0.5%)을 순매수했고, 그동안 주가는 -5.3%로 조용했습니다. 9~48일 전(최근8일 제외) 업종지수는 -7.6%인데 이 종목은 -5.3%로 업종지수보다 +2.4%p 선방했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +0.9% 위로 정배열이고, 종가는 60일 이평선을 +1.5% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "234340",
+      "name": "헥토파이낸셜",
+      "tier": "pass",
+      "score": 65.7,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 78.3,
+        "accumulation": 69.6,
+        "short_covering": 84.6,
+        "pbr_low": 22.6,
+        "dividend_yield": null,
+        "relative_strength": 79.5,
+        "volatility_squeeze": 77.1
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.6855139135744179
+        },
+        "accumulation": {
+          "net_buy_krw": 2121162395.0,
+          "intensity_pct": 0.7061852789626459,
+          "price_change_pct": 2.26757369614512
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.77001953125,
+          "max_ratio_3m_pct": 2.380859375,
+          "pct_of_max": 32.34208367514356
+        },
+        "pbr_low": {
+          "pbr": 1.59,
+          "percentile": 77.35849056603773,
+          "sector_name": "금융",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 1.09,
+          "percentile": 9.433962264150944
+        },
+        "relative_strength": {
+          "stock_ret_pct": 2.26757369614512,
+          "index_ret_pct": -9.53299248533096,
+          "excess_pct": 11.80056618147608,
+          "benchmark": "sector:2031"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 25.67521996740471,
+          "percentile": 22.857142857142858
+        }
+      },
+      "turnaround_score": 31.4,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 100.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 24.1,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 3.469370895289752
+        },
+        "ma_breakout": {
+          "close": 21500.0,
+          "ma20": 21481.5,
+          "ma60": 19909.333333333332,
+          "close_vs_ma60_pct": 7.989552638628456,
+          "ma20_vs_ma60_pct": 7.896631395660333
+        },
+        "short_term_breakout": {
+          "close": 21500.0,
+          "high60": 25350.0,
+          "pct_of_high60": 84.81262327416174
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -1.776049233252619,
+          "rs_prior10_pct": 10.499604706017806,
+          "benchmark": "sector:2031",
+          "accel_pct": -12.275653939270425
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -10817681.25,
+          "prior40_avg_krw": 53029059.875,
+          "ratio": -0.20399534284596818
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 21500,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 5724590000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.87,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(공매도 감소, 상대강도)와 턴어라운드 신호(거래량 동반 상승, 이평선 돌파)가 동시에 확인됐습니다.",
+        "bottom": "공매도잔고비중이 3개월 최고 2.38%에서 0.77%로 줄었습니다. 9~48일 전(최근8일 제외) 업종지수는 -9.5%인데 이 종목은 +2.3%로 업종지수보다 +11.8%p 선방했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 69%로 크게 줄었습니다. 볼린저밴드폭이 최근 구간 중 하위 23%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 21억원(유통시총의 0.7%)을 순매수했고, 그동안 주가는 +2.3%로 조용했습니다.",
+        "turnaround": "최근 8일 거래량이 이전 40일 평균 대비 347%로 늘었습니다. 20일 이평선이 60일 이평선보다 +7.9% 위로 정배열이고, 종가는 60일 이평선을 +8.0% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "024850",
+      "name": "HLB이노베이션",
+      "tier": "pass",
+      "score": 65.2,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 56.5,
+        "accumulation": 76.0,
+        "short_covering": 35.1,
+        "pbr_low": 67.9,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 36.3
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.7548577179169093
+        },
+        "accumulation": {
+          "net_buy_krw": 4108061475.0,
+          "intensity_pct": 0.7837121646277345,
+          "price_change_pct": 9.000584453535954
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.47998046875,
+          "max_ratio_3m_pct": 0.9501953125,
+          "pct_of_max": 50.51387461459404
+        },
+        "pbr_low": {
+          "pbr": 2.43,
+          "percentile": 32.075471698113205,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 9.000584453535954,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 22.515617452802637,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 40.655138502537454,
+          "percentile": 63.72549019607843
+        }
+      },
+      "turnaround_score": 6.3,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 50.0,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.9938476060183008
+        },
+        "ma_breakout": {
+          "close": 15130.0,
+          "ma20": 17984.0,
+          "ma60": 16228.833333333334,
+          "close_vs_ma60_pct": -6.770870775266248,
+          "ma20_vs_ma60_pct": 10.815113019009372
+        },
+        "short_term_breakout": {
+          "close": 15130.0,
+          "high60": 20500.0,
+          "pct_of_high60": 73.80487804878048
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -25.439108684406044,
+          "rs_prior10_pct": 16.696298718041636,
+          "benchmark": "sector:2072",
+          "accel_pct": -42.135407402447676
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -277551863.125,
+          "prior40_avg_krw": 102701536.875,
+          "ratio": -2.702509344751225
+        }
+      },
+      "status": "watching",
+      "close": 15130,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 3126939795,
+        "unstable_days_20d": 1,
+        "unstable": false,
+        "market_impact_pct": 1.6,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +9.0%로 업종지수보다 +22.5%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 41억원(유통시총의 0.8%)을 순매수했고, 그동안 주가는 +9.0%로 조용했습니다. PBR이 2.43배로 최근 5년 밴드 하위 32% 구간입니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 75%로 크게 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +10.8% 위로 정배열이고, 종가는 60일 이평선을 -6.8% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "078600",
+      "name": "대주전자재료",
+      "tier": "pass",
+      "score": 65.2,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 8.7,
+        "accumulation": 87.0,
+        "short_covering": 9.0,
+        "pbr_low": 73.6,
+        "dividend_yield": null,
+        "relative_strength": 77.8,
+        "volatility_squeeze": 85.7
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.3644757285178069
+        },
+        "accumulation": {
+          "net_buy_krw": 40309769450.0,
+          "intensity_pct": 2.5980007174859248,
+          "price_change_pct": -2.3978685612788597
+        },
+        "short_covering": {
+          "current_ratio_pct": 3.490234375,
+          "max_ratio_3m_pct": 3.759765625,
+          "pct_of_max": 92.83116883116882
+        },
+        "pbr_low": {
+          "pbr": 6.27,
+          "percentile": 26.41509433962264,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.1,
+          "percentile": 38.095238095238095
+        },
+        "relative_strength": {
+          "stock_ret_pct": -2.3978685612788597,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 11.117164437987824,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 18.411311002716506,
+          "percentile": 14.285714285714286
+        }
+      },
+      "turnaround_score": 18.4,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 83.4,
+        "short_term_breakout": 28.4,
+        "relative_strength_accel": 26.1,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7395383260253962
+        },
+        "ma_breakout": {
+          "close": 98800.0,
+          "ma20": 104085.0,
+          "ma60": 97175.0,
+          "close_vs_ma60_pct": 1.6722408026755853,
+          "ma20_vs_ma60_pct": 7.110882428608181
+        },
+        "short_term_breakout": {
+          "close": 98800.0,
+          "high60": 115300.0,
+          "pct_of_high60": 85.68950563746748
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -2.759611733186529,
+          "rs_prior10_pct": 2.012328518570339,
+          "benchmark": "sector:2072",
+          "accel_pct": -4.771940251756868
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -295963493.75,
+          "prior40_avg_krw": 1007744236.25,
+          "ratio": -0.2936890960064769
+        }
+      },
+      "status": "watching",
+      "close": 98800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 22834754800,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.22,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 403억원(유통시총의 2.6%)을 순매수했고, 그동안 주가는 -2.4%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 14%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 -2.4%로 업종지수보다 +11.1%p 선방했습니다. PBR이 6.27배로 최근 5년 밴드 하위 26% 구간입니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +7.1% 위로 정배열이고, 종가는 60일 이평선을 +1.7% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "000100",
+      "name": "유한양행",
+      "tier": "pass",
+      "score": 64.6,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 39.1,
+        "accumulation": 90.6,
+        "short_covering": 37.9,
+        "pbr_low": 47.2,
+        "dividend_yield": 84.9,
+        "relative_strength": 65.4,
+        "volatility_squeeze": 50.5
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.0082306715509963
+        },
+        "accumulation": {
+          "net_buy_krw": 54354704700.0,
+          "intensity_pct": 1.0004833254722085,
+          "price_change_pct": -7.665903890160186
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.5400390625,
+          "max_ratio_3m_pct": 2.2109375,
+          "pct_of_max": 69.65547703180212
+        },
+        "pbr_low": {
+          "pbr": 2.66,
+          "percentile": 52.83018867924528,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.73,
+          "percentile": 84.90566037735849
+        },
+        "relative_strength": {
+          "stock_ret_pct": -7.665903890160186,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 6.150850652195339,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 13.477040966150625,
+          "percentile": 49.523809523809526
+        }
+      },
+      "turnaround_score": 25.1,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 17.6,
+        "short_term_breakout": 22.2,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7037764112671766
+        },
+        "ma_breakout": {
+          "close": 73800.0,
+          "ma20": 77780.0,
+          "ma60": 78473.33333333333,
+          "close_vs_ma60_pct": -5.955313907059717,
+          "ma20_vs_ma60_pct": -0.8835273128875991
+        },
+        "short_term_breakout": {
+          "close": 73800.0,
+          "high60": 87400.0,
+          "pct_of_high60": 84.43935926773455
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -4.6205384203829585,
+          "rs_prior10_pct": -17.425233195656254,
+          "benchmark": "sector:1027",
+          "accel_pct": 12.804694775273296
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -3318481056.25,
+          "prior40_avg_krw": 1358867617.5,
+          "ratio": -2.442092970288918
+        }
+      },
+      "status": "watching",
+      "close": 73800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 15489882000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.32,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 544억원(유통시총의 1.0%)을 순매수했고, 그동안 주가는 -7.7%로 조용했습니다. 배당수익률이 0.7%로 최근 5년 대비 상위 15% 구간입니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 -7.7%로 업종지수보다 +6.2%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 50%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "상대강도가 이전 10일 -17.4%p에서 최근 10일 -4.6%p로 +12.8%p 가속됐습니다."
+      }
+    },
+    {
+      "ticker": "031330",
+      "name": "에스에이엠티",
+      "tier": "pass",
+      "score": 64.2,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 39.1,
+        "accumulation": 100.0,
+        "short_covering": 0.0,
+        "pbr_low": 18.9,
+        "dividend_yield": null,
+        "relative_strength": 88.2,
+        "volatility_squeeze": 81.0
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.2666648329849337
+        },
+        "accumulation": {
+          "net_buy_krw": 18155623395.0,
+          "intensity_pct": 2.453583656227708,
+          "price_change_pct": 3.457814661134173
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.81005859375,
+          "max_ratio_3m_pct": 0.7900390625,
+          "pct_of_max": 102.53399258343634
+        },
+        "pbr_low": {
+          "pbr": 1.45,
+          "percentile": 81.13207547169812,
+          "sector_name": "유통",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 3.17,
+          "percentile": 15.09433962264151
+        },
+        "relative_strength": {
+          "stock_ret_pct": 3.457814661134173,
+          "index_ret_pct": -11.82759090290071,
+          "excess_pct": 15.285405564034882,
+          "benchmark": "sector:2027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 17.161255467167464,
+          "percentile": 19.047619047619047
+        }
+      },
+      "turnaround_score": 7.1,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 43.9,
+        "short_term_breakout": 18.1,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5580432036188038
+        },
+        "ma_breakout": {
+          "close": 7400.0,
+          "ma20": 7406.5,
+          "ma60": 7438.0,
+          "close_vs_ma60_pct": -0.5108900242000538,
+          "ma20_vs_ma60_pct": -0.42350094111320247
+        },
+        "short_term_breakout": {
+          "close": 7400.0,
+          "high60": 8850.0,
+          "pct_of_high60": 83.61581920903954
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -5.395530516643543,
+          "rs_prior10_pct": 10.965874318195334,
+          "benchmark": "sector:2027",
+          "accel_pct": -16.36140483483888
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -396636429.375,
+          "prior40_avg_krw": 453890584.875,
+          "ratio": -0.8738591250669638
+        }
+      },
+      "status": "watching",
+      "close": 7400,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 7477126500,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.67,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 182억원(유통시총의 2.5%)을 순매수했고, 그동안 주가는 +3.5%로 조용했습니다. 9~48일 전(최근8일 제외) 업종지수는 -11.8%인데 이 종목은 +3.5%로 업종지수보다 +15.3%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 19%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": ""
+      }
+    },
+    {
+      "ticker": "263750",
+      "name": "펄어비스",
+      "tier": "pass",
+      "score": 64.0,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 47.8,
+        "accumulation": 91.3,
+        "short_covering": 12.9,
+        "pbr_low": 98.1,
+        "dividend_yield": null,
+        "relative_strength": 12.5,
+        "volatility_squeeze": 20.0
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.0282125521931207
+        },
+        "accumulation": {
+          "net_buy_krw": 34622317575.0,
+          "intensity_pct": 1.8932150520266193,
+          "price_change_pct": 2.499999999999991
+        },
+        "short_covering": {
+          "current_ratio_pct": 2.33984375,
+          "max_ratio_3m_pct": 2.609375,
+          "pct_of_max": 89.67065868263472
+        },
+        "pbr_low": {
+          "pbr": 2.4,
+          "percentile": 1.8867924528301887,
+          "sector_name": "IT 서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 2.499999999999991,
+          "index_ret_pct": 17.48761522543425,
+          "excess_pct": -14.987615225434258,
+          "benchmark": "sector:2118"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 27.151740047557105,
+          "percentile": 80.0
+        }
+      },
+      "turnaround_score": 7.6,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 21.9,
+        "ma_breakout": 20.4,
+        "short_term_breakout": 15.7,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.3282586673844279
+        },
+        "ma_breakout": {
+          "close": 29100.0,
+          "ma20": 31482.5,
+          "ma60": 31655.833333333332,
+          "close_vs_ma60_pct": -8.073814726090502,
+          "ma20_vs_ma60_pct": -0.5475557427540962
+        },
+        "short_term_breakout": {
+          "close": 29100.0,
+          "high60": 35000.0,
+          "pct_of_high60": 83.14285714285714
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -22.031933929375402,
+          "rs_prior10_pct": 2.9296421898479474,
+          "benchmark": "sector:2118",
+          "accel_pct": -24.96157611922335
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -2450601518.75,
+          "prior40_avg_krw": 865557939.375,
+          "ratio": -2.8312391432970094
+        }
+      },
+      "status": "watching",
+      "close": 29100,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 7744732200,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.65,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "PBR이 2.40배로 최근 5년 밴드 하위 2% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 346억원(유통시총의 1.9%)을 순매수했고, 그동안 주가는 +2.5%로 조용했습니다.",
+        "turnaround": ""
+      }
+    },
+    {
+      "ticker": "195940",
+      "name": "HK이노엔",
+      "tier": "pass",
+      "score": 63.7,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 65.2,
+        "accumulation": 60.9,
+        "short_covering": 0.0,
+        "pbr_low": 71.7,
+        "dividend_yield": 88.0,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 90.5
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9011182942860745
+        },
+        "accumulation": {
+          "net_buy_krw": 14403727700.0,
+          "intensity_pct": 1.190699370229322,
+          "price_change_pct": 21.448467966573826
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.260009765625,
+          "max_ratio_3m_pct": 0.239990234375,
+          "pct_of_max": 108.34181078331638
+        },
+        "pbr_low": {
+          "pbr": 0.88,
+          "percentile": 28.30188679245283,
+          "sector_name": "제약",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.99,
+          "percentile": 88.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": 21.448467966573826,
+          "index_ret_pct": -10.70452412039542,
+          "excess_pct": 32.15299208696925,
+          "benchmark": "sector:2066"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 10.945403303202928,
+          "percentile": 9.523809523809524
+        }
+      },
+      "turnaround_score": 48.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 66.5,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 89.7,
+        "relative_strength_accel": 83.8,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.9980298878207219
+        },
+        "ma_breakout": {
+          "close": 42700.0,
+          "ma20": 41555.0,
+          "ma60": 38239.166666666664,
+          "close_vs_ma60_pct": 11.665613354544867,
+          "ma20_vs_ma60_pct": 8.671301240002622
+        },
+        "short_term_breakout": {
+          "close": 42700.0,
+          "high60": 43600.0,
+          "pct_of_high60": 97.93577981651376
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 5.115716536827031,
+          "rs_prior10_pct": -1.6369372981435815,
+          "benchmark": "sector:2066",
+          "accel_pct": 6.752653834970612
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -204291087.5,
+          "prior40_avg_krw": 360093192.5,
+          "ratio": -0.5673283798609995
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 42700,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 5734567300,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.87,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, 변동성 수축)와 턴어라운드 신호(이평선 돌파, 단기 고점 돌파)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -10.7%인데 이 종목은 +21.4%로 업종지수보다 +32.2%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 10%로 가격이 좁게 눌려 있습니다. 배당수익률이 1.0%로 최근 5년 대비 상위 12% 구간입니다. PBR이 0.88배로 최근 5년 밴드 하위 28% 구간입니다. 이 업종은 장부가치가 실질 가치를 충분히 반영하지 못할 수 있어 PBR 해석에 주의가 필요합니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 90%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 144억원(유통시총의 1.2%)을 순매수했고, 그동안 주가는 +21.4%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +8.7% 위로 정배열이고, 종가는 60일 이평선을 +11.7% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 98%까지 올라왔습니다. 상대강도가 이전 10일 -1.6%p에서 최근 10일 +5.1%p로 +6.8%p 가속됐습니다. 최근 8일 거래량이 이전 40일 평균 대비 200%로 늘었습니다."
+      }
+    },
+    {
+      "ticker": "310200",
+      "name": "애니플러스",
+      "tier": "pass",
+      "score": 63.6,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 73.9,
+        "accumulation": 63.9,
+        "short_covering": 38.6,
+        "pbr_low": 90.6,
+        "dividend_yield": 57.1,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 27.6
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.7662609787409724
+        },
+        "accumulation": {
+          "net_buy_krw": 4080052029.0,
+          "intensity_pct": 3.286453932853812,
+          "price_change_pct": 35.64593301435406
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.0,
+          "max_ratio_3m_pct": 0.509765625,
+          "pct_of_max": 0.0
+        },
+        "pbr_low": {
+          "pbr": 0.92,
+          "percentile": 9.433962264150944,
+          "sector_name": "오락·문화",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 4.39,
+          "percentile": 57.142857142857146
+        },
+        "relative_strength": {
+          "stock_ret_pct": 35.64593301435406,
+          "index_ret_pct": 9.707661290322566,
+          "excess_pct": 25.93827172403149,
+          "benchmark": "sector:2037"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 41.38709711804046,
+          "percentile": 72.38095238095238
+        }
+      },
+      "turnaround_score": 21.3,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 51.6,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.7735250776622327
+        },
+        "ma_breakout": {
+          "close": 2380.0,
+          "ma20": 2519.75,
+          "ma60": 2207.5333333333333,
+          "close_vs_ma60_pct": 7.812641560716337,
+          "ma20_vs_ma60_pct": 14.143236795216382
+        },
+        "short_term_breakout": {
+          "close": 2380.0,
+          "high60": 3060.0,
+          "pct_of_high60": 77.77777777777779
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -2.523794411708369,
+          "rs_prior10_pct": 25.799658686807913,
+          "benchmark": "sector:2037",
+          "accel_pct": -28.323453098516282
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -277581181.75,
+          "prior40_avg_krw": 102001300.725,
+          "ratio": -2.721349431595692
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 2380,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 2546034750,
+        "unstable_days_20d": 5,
+        "unstable": true,
+        "market_impact_pct": 1.96,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, PBR 역사적 저점)와 턴어라운드 신호(이평선 돌파, 거래량 동반 상승)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 +9.7%인데 이 종목은 +35.6%로 업종지수보다 +25.9%p 선방했습니다. PBR이 0.92배로 최근 5년 밴드 하위 9% 구간입니다. 이 업종은 장부가치가 실질 가치를 충분히 반영하지 못할 수 있어 PBR 해석에 주의가 필요합니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 77%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 41억원(유통시총의 3.3%)을 순매수했고, 그동안 주가는 +35.6%로 조용했습니다. 배당수익률이 4.4%로 최근 5년 대비 상위 43% 구간입니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +14.1% 위로 정배열이고, 종가는 60일 이평선을 +7.8% 돌파했습니다. 최근 8일 거래량이 이전 40일 평균 대비 177%로 늘었습니다."
+      }
+    },
+    {
+      "ticker": "059120",
+      "name": "아진엑스텍",
+      "tier": "pass",
+      "score": 63.3,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 87.0,
+        "accumulation": 57.8,
+        "short_covering": 82.3,
+        "pbr_low": 7.5,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 96.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.6427290456123944
+        },
+        "accumulation": {
+          "net_buy_krw": 1376526935.0,
+          "intensity_pct": 0.9258460431094249,
+          "price_change_pct": 25.577812018489986
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.31005859375,
+          "max_ratio_3m_pct": 1.5703125,
+          "pct_of_max": 19.74502487562189
+        },
+        "pbr_low": {
+          "pbr": 3.38,
+          "percentile": 92.45283018867924,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": 0.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": 25.577812018489986,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 39.09284501775667,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 17.801977470283653,
+          "percentile": 3.8095238095238093
+        }
+      },
+      "turnaround_score": 45.7,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.4,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 93.3,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.0065424622641865
+        },
+        "ma_breakout": {
+          "close": 8120.0,
+          "ma20": 7770.0,
+          "ma60": 6736.416666666667,
+          "close_vs_ma60_pct": 20.53886215470638,
+          "ma20_vs_ma60_pct": 15.343221544589724
+        },
+        "short_term_breakout": {
+          "close": 8120.0,
+          "high60": 8230.0,
+          "pct_of_high60": 98.66342648845686
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -0.4605317453519775,
+          "rs_prior10_pct": 19.65090290444873,
+          "benchmark": "sector:2072",
+          "accel_pct": -20.111434649800707
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 109065268.75,
+          "prior40_avg_krw": 34413173.375,
+          "ratio": 3.1692883292545235
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 8120,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 4501565600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 1.11,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, 변동성 수축)와 턴어라운드 신호(이평선 돌파, 매집 가속)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +25.6%로 업종지수보다 +39.1%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 4%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 64%로 크게 줄었습니다. 공매도잔고비중이 3개월 최고 1.57%에서 0.31%로 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 14억원(유통시총의 0.9%)을 순매수했고, 그동안 주가는 +25.6%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +15.3% 위로 정배열이고, 종가는 60일 이평선을 +20.5% 돌파했습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 317%로 매집이 강해졌습니다. 현재가가 최근 60일 박스권 고점의 99%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "011210",
+      "name": "현대위아",
+      "tier": "pass",
+      "score": 63.1,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 60.9,
+        "accumulation": 59.6,
+        "short_covering": 32.9,
+        "pbr_low": 75.5,
+        "dividend_yield": 94.3,
+        "relative_strength": 83.1,
+        "volatility_squeeze": 62.9
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9870106201434796
+        },
+        "accumulation": {
+          "net_buy_krw": 10245342800.0,
+          "intensity_pct": 0.6849729416159532,
+          "price_change_pct": -0.5758157389635365
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.04998779296875,
+          "max_ratio_3m_pct": 0.3701171875,
+          "pct_of_max": 13.505936675461742
+        },
+        "pbr_low": {
+          "pbr": 0.37,
+          "percentile": 24.528301886792452,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 2.39,
+          "percentile": 94.33962264150944
+        },
+        "relative_strength": {
+          "stock_ret_pct": -0.5758157389635365,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 13.240938803391987,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 12.1391492844546,
+          "percentile": 37.142857142857146
+        }
+      },
+      "turnaround_score": 48.5,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 3.7,
+        "ma_breakout": 93.7,
+        "short_term_breakout": 100.0,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 26.7,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.0557098851278057
+        },
+        "ma_breakout": {
+          "close": 55000.0,
+          "ma20": 51595.0,
+          "ma60": 50461.666666666664,
+          "close_vs_ma60_pct": 8.9936255243254,
+          "ma20_vs_ma60_pct": 2.245929253228528
+        },
+        "short_term_breakout": {
+          "close": 55000.0,
+          "high60": 55000.0,
+          "pct_of_high60": 100.0
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 8.170668445968431,
+          "rs_prior10_pct": -7.974588138607852,
+          "benchmark": "sector:1027",
+          "accel_pct": 16.145256584576284
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 230479671.875,
+          "prior40_avg_krw": 256133570.0,
+          "ratio": 0.8998417188149136
+        }
+      },
+      "status": "watching",
+      "close": 55000,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 3492610000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 1.43,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "배당수익률이 2.4%로 최근 5년 대비 상위 6% 구간입니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 -0.6%로 업종지수보다 +13.2%p 선방했습니다. PBR이 0.37배로 최근 5년 밴드 하위 25% 구간입니다. 볼린저밴드폭이 최근 구간 중 하위 37%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 99%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 102억원(유통시총의 0.7%)을 순매수했고, 그동안 주가는 -0.6%로 조용했습니다.",
+        "turnaround": "현재가가 최근 60일 박스권 고점의 100%까지 올라왔습니다. 상대강도가 이전 10일 -8.0%p에서 최근 10일 +8.2%p로 +16.1%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +2.2% 위로 정배열이고, 종가는 60일 이평선을 +9.0% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "036460",
+      "name": "한국가스공사",
+      "tier": "pass",
+      "score": 62.7,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 26.1,
+        "accumulation": 91.3,
+        "short_covering": 8.4,
+        "pbr_low": 62.3,
+        "dividend_yield": null,
+        "relative_strength": 55.4,
+        "volatility_squeeze": 62.9
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9908105154692101
+        },
+        "accumulation": {
+          "net_buy_krw": 45446530875.0,
+          "intensity_pct": 1.3093327394645553,
+          "price_change_pct": -0.5434782608695676
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.0999755859375,
+          "max_ratio_3m_pct": 0.1400146484375,
+          "pct_of_max": 71.40366172624238
+        },
+        "pbr_low": {
+          "pbr": 0.29,
+          "percentile": 37.735849056603776,
+          "sector_name": "전기·가스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 3.21,
+          "percentile": 10.344827586206897
+        },
+        "relative_strength": {
+          "stock_ret_pct": -0.5434782608695676,
+          "index_ret_pct": -2.7121517109863325,
+          "excess_pct": 2.168673450116765,
+          "benchmark": "sector:1017"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 7.768517000166615,
+          "percentile": 37.142857142857146
+        }
+      },
+      "turnaround_score": 71.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 53.1,
+        "ma_breakout": 57.8,
+        "short_term_breakout": 89.6,
+        "relative_strength_accel": 82.4,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 70.2
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.7959528777495528
+        },
+        "ma_breakout": {
+          "close": 37600.0,
+          "ma20": 36230.0,
+          "ma60": 36529.166666666664,
+          "close_vs_ma60_pct": 2.9314474734801026,
+          "ma20_vs_ma60_pct": -0.8189802669099968
+        },
+        "short_term_breakout": {
+          "close": 37600.0,
+          "high60": 38400.0,
+          "pct_of_high60": 97.91666666666666
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 2.5075199974769147,
+          "rs_prior10_pct": -3.971619503341306,
+          "benchmark": "sector:1017",
+          "accel_pct": 6.479139500818221
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 3976695434.375,
+          "prior40_avg_krw": 1136163271.875,
+          "ratio": 3.5001091241158457
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 37600,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 6782570000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.74,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(기관·외국인 매집, 변동성 수축)와 턴어라운드 신호(매집 가속, 단기 고점 돌파)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 454억원(유통시총의 1.3%)을 순매수했고, 그동안 주가는 -0.5%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 37%로 가격이 좁게 눌려 있습니다. PBR이 0.29배로 최근 5년 밴드 하위 38% 구간입니다. 9~48일 전(최근8일 제외) 업종지수는 -2.7%인데 이 종목은 -0.5%로 업종지수보다 +2.2%p 선방했습니다.",
+        "turnaround": "최근 8일 일평균 순매수가 이전 40일 평균의 350%로 매집이 강해졌습니다. 현재가가 최근 60일 박스권 고점의 98%까지 올라왔습니다. 상대강도가 이전 10일 -4.0%p에서 최근 10일 +2.5%p로 +6.5%p 가속됐습니다. 20일 이평선이 60일 이평선보다 -0.8% 위로 정배열이고, 종가는 60일 이평선을 +2.9% 돌파했습니다. 최근 8일 거래량이 이전 40일 평균 대비 180%로 늘었습니다."
+      }
+    },
+    {
+      "ticker": "006340",
+      "name": "대원전선",
+      "tier": "pass",
+      "score": 62.4,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 100.0,
+        "accumulation": 82.6,
+        "short_covering": 28.9,
+        "pbr_low": 13.2,
+        "dividend_yield": null,
+        "relative_strength": 76.5,
+        "volatility_squeeze": 44.8
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.5631886672090207
+        },
+        "accumulation": {
+          "net_buy_krw": 10740722810.0,
+          "intensity_pct": 1.2418298188707082,
+          "price_change_pct": -3.22283609576427
+        },
+        "short_covering": {
+          "current_ratio_pct": 3.220703125,
+          "max_ratio_3m_pct": 4.19140625,
+          "pct_of_max": 76.84063373718546
+        },
+        "pbr_low": {
+          "pbr": 5.42,
+          "percentile": 86.79245283018868,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": -3.22283609576427,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 10.593918446591255,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 40.515864565817814,
+          "percentile": 55.23809523809524
+        }
+      },
+      "turnaround_score": 38.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 11.9,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.4830054942560349
+        },
+        "ma_breakout": {
+          "close": 11030.0,
+          "ma20": 10577.0,
+          "ma60": 10043.666666666666,
+          "close_vs_ma60_pct": 9.82045069861605,
+          "ma20_vs_ma60_pct": 5.310145697122571
+        },
+        "short_term_breakout": {
+          "close": 11030.0,
+          "high60": 13390.0,
+          "pct_of_high60": 82.37490664675131
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 0.9442861909949252,
+          "rs_prior10_pct": 41.895050093253914,
+          "benchmark": "sector:1027",
+          "accel_pct": -40.95076390225899
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 638627320.625,
+          "prior40_avg_krw": 268518070.25,
+          "ratio": 2.3783401989684156
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 11030,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 18458341010,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.27,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(거래량 고갈, 기관·외국인 매집)와 턴어라운드 신호(이평선 돌파, 매집 가속)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 56%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 107억원(유통시총의 1.2%)을 순매수했고, 그동안 주가는 -3.2%로 조용했습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 -3.2%로 업종지수보다 +10.6%p 선방했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +5.3% 위로 정배열이고, 종가는 60일 이평선을 +9.8% 돌파했습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 238%로 매집이 강해졌습니다."
+      }
+    },
+    {
+      "ticker": "042370",
+      "name": "비츠로테크",
+      "tier": "pass",
+      "score": 62.0,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 60.9,
+        "accumulation": 45.1,
+        "short_covering": 61.1,
+        "pbr_low": 92.5,
+        "dividend_yield": 94.3,
+        "relative_strength": 47.9,
+        "volatility_squeeze": 77.1
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.972542665422075
+        },
+        "accumulation": {
+          "net_buy_krw": 1320428875.0,
+          "intensity_pct": 0.5424973151176204,
+          "price_change_pct": -10.392156862745095
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.35009765625,
+          "max_ratio_3m_pct": 1.23046875,
+          "pct_of_max": 28.452380952380953
+        },
+        "pbr_low": {
+          "pbr": 0.8,
+          "percentile": 7.547169811320755,
+          "sector_name": "금융",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.76,
+          "percentile": 94.33962264150944
+        },
+        "relative_strength": {
+          "stock_ret_pct": -10.392156862745095,
+          "index_ret_pct": -9.53299248533096,
+          "excess_pct": -0.8591643774141344,
+          "benchmark": "sector:2031"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 26.187657852578017,
+          "percentile": 22.857142857142858
+        }
+      },
+      "turnaround_score": 12.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 87.5,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 8.5,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5042464991265555
+        },
+        "ma_breakout": {
+          "close": 9290.0,
+          "ma20": 9065.5,
+          "ma60": 8899.666666666666,
+          "close_vs_ma60_pct": 4.385932057380433,
+          "ma20_vs_ma60_pct": 1.8633656691261915
+        },
+        "short_term_breakout": {
+          "close": 9290.0,
+          "high60": 11790.0,
+          "pct_of_high60": 78.79558948261239
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 4.667386740916546,
+          "rs_prior10_pct": 12.9664415210917,
+          "benchmark": "sector:2031",
+          "accel_pct": -8.299054780175153
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -135202683.75,
+          "prior40_avg_krw": 33010721.875,
+          "ratio": -4.095720301481593
+        }
+      },
+      "status": "watching",
+      "close": 9290,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 2534432770,
+        "unstable_days_20d": 2,
+        "unstable": false,
+        "market_impact_pct": 1.97,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "배당수익률이 0.8%로 최근 5년 대비 상위 6% 구간입니다. PBR이 0.80배로 최근 5년 밴드 하위 8% 구간입니다. 볼린저밴드폭이 최근 구간 중 하위 23%로 가격이 좁게 눌려 있습니다. 공매도잔고비중이 3개월 최고 1.23%에서 0.35%로 줄었습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 97%로 크게 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +1.9% 위로 정배열이고, 종가는 60일 이평선을 +4.4% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "115180",
+      "name": "큐리언트",
+      "tier": "pass",
+      "score": 62.0,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 21.7,
+        "accumulation": 89.4,
+        "short_covering": 100.0,
+        "pbr_low": 17.0,
+        "dividend_yield": null,
+        "relative_strength": 43.3,
+        "volatility_squeeze": 63.8
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.2741318227167007
+        },
+        "accumulation": {
+          "net_buy_krw": 38741364503.0,
+          "intensity_pct": 4.988366870295884,
+          "price_change_pct": -10.310880829015545
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.77978515625,
+          "max_ratio_3m_pct": 4.0390625,
+          "pct_of_max": 19.306092843326887
+        },
+        "pbr_low": {
+          "pbr": 19.14,
+          "percentile": 83.01886792452831,
+          "sector_name": "일반서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": -10.310880829015545,
+          "index_ret_pct": -7.628164075213395,
+          "excess_pct": -2.68271675380215,
+          "benchmark": "sector:2012"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 36.97155261894743,
+          "percentile": 36.19047619047619
+        }
+      },
+      "turnaround_score": 8.4,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 12.8,
+        "ma_breakout": 50.0,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.19152384563052
+        },
+        "ma_breakout": {
+          "close": 17400.0,
+          "ma20": 19413.0,
+          "ma60": 18349.333333333332,
+          "close_vs_ma60_pct": -5.173666618224089,
+          "ma20_vs_ma60_pct": 5.796759191977917
+        },
+        "short_term_breakout": {
+          "close": 17400.0,
+          "high60": 25000.0,
+          "pct_of_high60": 69.6
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -25.04631319225953,
+          "rs_prior10_pct": 73.76337324726056,
+          "benchmark": "sector:2012",
+          "accel_pct": -98.80968643952009
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 37392351.875,
+          "prior40_avg_krw": 968534112.575,
+          "ratio": 0.03860716043917809
+        }
+      },
+      "status": "watching",
+      "close": 17400,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 8627772600,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.58,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "공매도잔고비중이 3개월 최고 4.04%에서 0.78%로 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 387억원(유통시총의 5.0%)을 순매수했고, 그동안 주가는 -10.3%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 36%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +5.8% 위로 정배열이고, 종가는 60일 이평선을 -5.2% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "010170",
+      "name": "대한광통신",
+      "tier": "pass",
+      "score": 61.8,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 82.6,
+        "accumulation": 75.8,
+        "short_covering": 8.8,
+        "pbr_low": 5.7,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 96.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.7647124688304424
+        },
+        "accumulation": {
+          "net_buy_krw": 126818585680.0,
+          "intensity_pct": 5.966560510955541,
+          "price_change_pct": 17.121212121212114
+        },
+        "short_covering": {
+          "current_ratio_pct": 4.171875,
+          "max_ratio_3m_pct": 4.48828125,
+          "pct_of_max": 92.95039164490862
+        },
+        "pbr_low": {
+          "pbr": 29.86,
+          "percentile": 94.33962264150944,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 17.121212121212114,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 30.6362451204788,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 20.918818801274895,
+          "percentile": 3.8095238095238093
+        }
+      },
+      "turnaround_score": 6.7,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 53.1,
+        "short_term_breakout": 0.0,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5378136849933008
+        },
+        "ma_breakout": {
+          "close": 13670.0,
+          "ma20": 14787.5,
+          "ma60": 14296.5,
+          "close_vs_ma60_pct": -4.382191445458679,
+          "ma20_vs_ma60_pct": 3.434407022697863
+        },
+        "short_term_breakout": {
+          "close": 13670.0,
+          "high60": 18530.0,
+          "pct_of_high60": 73.77226119805721
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -18.260574410911644,
+          "rs_prior10_pct": 8.689825727365807,
+          "benchmark": "sector:2072",
+          "accel_pct": -26.950400138277452
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -3190854947.5,
+          "prior40_avg_krw": 3170464642.0,
+          "ratio": -1.0064313303576655
+        }
+      },
+      "status": "watching",
+      "close": 13670,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 49153253175,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.1,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +17.1%로 업종지수보다 +30.6%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 4%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 76%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 1,268억원(유통시총의 6.0%)을 순매수했고, 그동안 주가는 +17.1%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +3.4% 위로 정배열이고, 종가는 60일 이평선을 -4.4% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "488280",
+      "name": "에스투더블유",
+      "tier": "pass",
+      "score": 61.5,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 15.4,
+        "accumulation": 70.0,
+        "short_covering": 87.4,
+        "pbr_low": 71.4,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 20.0
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.2223004147442411
+        },
+        "accumulation": {
+          "net_buy_krw": 13919031090.0,
+          "intensity_pct": 8.191330221440026,
+          "price_change_pct": 50.0
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.1796875,
+          "max_ratio_3m_pct": 3.919921875,
+          "pct_of_max": 30.09466865969108
+        },
+        "pbr_low": {
+          "pbr": 4.97,
+          "percentile": 28.571428571428573,
+          "sector_name": "IT 서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 50.0,
+          "index_ret_pct": 17.48761522543425,
+          "excess_pct": 32.51238477456575,
+          "benchmark": "sector:2118"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 73.78255978600818,
+          "percentile": 80.0
+        }
+      },
+      "turnaround_score": 26.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 17.5,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 50.8,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.9534473608410852
+        },
+        "ma_breakout": {
+          "close": 15680.0,
+          "ma20": 14865.5,
+          "ma60": 12296.333333333334,
+          "close_vs_ma60_pct": 27.51768819973433,
+          "ma20_vs_ma60_pct": 20.89376236818563
+        },
+        "short_term_breakout": {
+          "close": 15680.0,
+          "high60": 18780.0,
+          "pct_of_high60": 83.49307774227903
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -14.82954499606921,
+          "rs_prior10_pct": 75.2174594881482,
+          "benchmark": "sector:2118",
+          "accel_pct": -90.04700448421741
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 439328843.125,
+          "prior40_avg_krw": 347975777.25,
+          "ratio": 1.2625270833416897
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 15680,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 12174085280,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.41,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(상대강도, 공매도 감소)와 턴어라운드 신호(이평선 돌파, 매집 가속)가 동시에 확인됐습니다.",
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 +17.5%인데 이 종목은 +50.0%로 업종지수보다 +32.5%p 선방했습니다. 공매도잔고비중이 3개월 최고 3.92%에서 1.18%로 줄었습니다. PBR이 4.97배로 최근 5년 밴드 하위 29% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 139억원(유통시총의 8.2%)을 순매수했고, 그동안 주가는 +50.0%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +20.9% 위로 정배열이고, 종가는 60일 이평선을 +27.5% 돌파했습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 126%로 매집이 강해졌습니다."
+      }
+    },
+    {
+      "ticker": "128940",
+      "name": "한미약품",
+      "tier": "pass",
+      "score": 61.2,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 52.2,
+        "accumulation": 67.0,
+        "short_covering": 70.7,
+        "pbr_low": 13.2,
+        "dividend_yield": 84.9,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 82.9
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9790222289626485
+        },
+        "accumulation": {
+          "net_buy_krw": 148652546500.0,
+          "intensity_pct": 2.6338916258850316,
+          "price_change_pct": 21.822849807445444
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.85986328125,
+          "max_ratio_3m_pct": 1.990234375,
+          "pct_of_max": 43.204121687929344
+        },
+        "pbr_low": {
+          "pbr": 5.01,
+          "percentile": 86.79245283018868,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.4,
+          "percentile": 84.90566037735849
+        },
+        "relative_strength": {
+          "stock_ret_pct": 21.822849807445444,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 35.63960434980097,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 15.147734567423832,
+          "percentile": 17.142857142857142
+        }
+      },
+      "turnaround_score": 29.3,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 69.9,
+        "short_term_breakout": 15.3,
+        "relative_strength_accel": 91.3,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.46000765403750477
+        },
+        "ma_breakout": {
+          "close": 443500.0,
+          "ma20": 467350.0,
+          "ma60": 448100.0,
+          "close_vs_ma60_pct": -1.0265565721937069,
+          "ma20_vs_ma60_pct": 4.295916090158447
+        },
+        "short_term_breakout": {
+          "close": 443500.0,
+          "high60": 534000.0,
+          "pct_of_high60": 83.05243445692884
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -4.138153856688986,
+          "rs_prior10_pct": -12.392419579866033,
+          "benchmark": "sector:1027",
+          "accel_pct": 8.254265723177046
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -2843276562.5,
+          "prior40_avg_krw": 3716313662.5,
+          "ratio": -0.7650798131466924
+        }
+      },
+      "status": "watching",
+      "close": 443500,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 30303024500,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.17,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 +21.8%로 업종지수보다 +35.6%p 선방했습니다. 배당수익률이 0.4%로 최근 5년 대비 상위 15% 구간입니다. 볼린저밴드폭이 최근 구간 중 하위 17%로 가격이 좁게 눌려 있습니다. 공매도잔고비중이 3개월 최고 1.99%에서 0.86%로 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 1,487억원(유통시총의 2.6%)을 순매수했고, 그동안 주가는 +21.8%로 조용했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 98%로 크게 줄었습니다.",
+        "turnaround": "상대강도가 이전 10일 -12.4%p에서 최근 10일 -4.1%p로 +8.3%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +4.3% 위로 정배열이고, 종가는 60일 이평선을 -1.0% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "293490",
+      "name": "카카오게임즈",
+      "tier": "pass",
+      "score": 60.9,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 70.0,
+        "short_covering": 83.2,
+        "pbr_low": 64.2,
+        "dividend_yield": null,
+        "relative_strength": 71.6,
+        "volatility_squeeze": 27.6
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.261517353928594
+        },
+        "accumulation": {
+          "net_buy_krw": 37247465210.0,
+          "intensity_pct": 2.957100578002298,
+          "price_change_pct": 26.116504854368937
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.409912109375,
+          "max_ratio_3m_pct": 1.7001953125,
+          "pct_of_max": 24.10970706490523
+        },
+        "pbr_low": {
+          "pbr": 1.0,
+          "percentile": 35.84905660377358,
+          "sector_name": "IT 서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 26.116504854368937,
+          "index_ret_pct": 17.48761522543425,
+          "excess_pct": 8.628889628934688,
+          "benchmark": "sector:2118"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 22.84268071413184,
+          "percentile": 72.38095238095238
+        }
+      },
+      "turnaround_score": 43.5,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 2.7,
+        "ma_breakout": 84.6,
+        "short_term_breakout": 40.0,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 100.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.0399489624259317
+        },
+        "ma_breakout": {
+          "close": 11800.0,
+          "ma20": 12243.0,
+          "ma60": 11577.833333333334,
+          "close_vs_ma60_pct": 1.9188967423380832,
+          "ma20_vs_ma60_pct": 5.745173967495352
+        },
+        "short_term_breakout": {
+          "close": 11800.0,
+          "high60": 13410.0,
+          "pct_of_high60": 87.99403430275913
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -12.86400314674716,
+          "rs_prior10_pct": -24.38388992528717,
+          "benchmark": "sector:2118",
+          "accel_pct": 11.519886778540013
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -433092612.5,
+          "prior40_avg_krw": 931186630.25,
+          "ratio": -0.46509754159993216
+        }
+      },
+      "status": "watching",
+      "close": 11800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 5177025800,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.97,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "공매도잔고비중이 3개월 최고 1.70%에서 0.41%로 줄었습니다. 9~48일 전(최근8일 제외) 업종지수는 +17.5%인데 이 종목은 +26.1%로 업종지수보다 +8.6%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 372억원(유통시총의 3.0%)을 순매수했고, 그동안 주가는 +26.1%로 조용했습니다. PBR이 1.00배로 최근 5년 밴드 하위 36% 구간입니다.",
+        "turnaround": "상대강도가 이전 10일 -24.4%p에서 최근 10일 -12.9%p로 +11.5%p 가속됐습니다. 20일 이평선이 60일 이평선보다 +5.7% 위로 정배열이고, 종가는 60일 이평선을 +1.9% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "294570",
+      "name": "쿠콘",
+      "tier": "pass",
+      "score": 60.9,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 60.9,
+        "accumulation": 77.4,
+        "short_covering": 29.8,
+        "pbr_low": 88.7,
+        "dividend_yield": 96.0,
+        "relative_strength": 26.7,
+        "volatility_squeeze": 4.8
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.7177816265247892
+        },
+        "accumulation": {
+          "net_buy_krw": 2994371535.0,
+          "intensity_pct": 0.9330670581302838,
+          "price_change_pct": 8.151093439363821
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.91015625,
+          "max_ratio_3m_pct": 1.349609375,
+          "pct_of_max": 67.43849493487699
+        },
+        "pbr_low": {
+          "pbr": 1.19,
+          "percentile": 11.320754716981131,
+          "sector_name": "IT 서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 1.48,
+          "percentile": 96.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": 8.151093439363821,
+          "index_ret_pct": 17.48761522543425,
+          "excess_pct": -9.336521786070428,
+          "benchmark": "sector:2118"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 88.32875793329457,
+          "percentile": 95.23809523809524
+        }
+      },
+      "turnaround_score": 78.0,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 100.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 28.6,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 11.905046710493796
+        },
+        "ma_breakout": {
+          "close": 31800.0,
+          "ma20": 27017.5,
+          "ma60": 24257.333333333332,
+          "close_vs_ma60_pct": 31.094376958170734,
+          "ma20_vs_ma60_pct": 11.378689605892383
+        },
+        "short_term_breakout": {
+          "close": 31800.0,
+          "high60": 37100.0,
+          "pct_of_high60": 85.71428571428571
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 30.4844131428456,
+          "rs_prior10_pct": 4.875867073973428,
+          "benchmark": "sector:2118",
+          "accel_pct": 25.608546068872172
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 712487940.625,
+          "prior40_avg_krw": 74859288.375,
+          "ratio": 9.517695881049043
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 31800,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 5388207900,
+        "unstable_days_20d": 4,
+        "unstable": true,
+        "market_impact_pct": 0.93,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(배당수익률, PBR 역사적 저점)와 턴어라운드 신호(거래량 동반 상승, 이평선 돌파)가 동시에 확인됐습니다.",
+        "bottom": "배당수익률이 1.5%로 최근 5년 대비 상위 4% 구간입니다. PBR이 1.19배로 최근 5년 밴드 하위 11% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 30억원(유통시총의 0.9%)을 순매수했고, 그동안 주가는 +8.2%로 조용했습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 72%로 크게 줄었습니다.",
+        "turnaround": "최근 8일 거래량이 이전 40일 평균 대비 1191%로 늘었습니다. 20일 이평선이 60일 이평선보다 +11.4% 위로 정배열이고, 종가는 60일 이평선을 +31.1% 돌파했습니다. 상대강도가 이전 10일 +4.9%p에서 최근 10일 +30.5%p로 +25.6%p 가속됐습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 952%로 매집이 강해졌습니다."
+      }
+    },
+    {
+      "ticker": "060720",
+      "name": "KH바텍",
+      "tier": "pass",
+      "score": 60.7,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 70.0,
+        "short_covering": 67.8,
+        "pbr_low": 45.3,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 47.6
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.1084992619097829
+        },
+        "accumulation": {
+          "net_buy_krw": 16162367065.0,
+          "intensity_pct": 4.195489431791318,
+          "price_change_pct": 55.44642857142856
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.1796875,
+          "max_ratio_3m_pct": 2.580078125,
+          "pct_of_max": 45.722937168811505
+        },
+        "pbr_low": {
+          "pbr": 1.3,
+          "percentile": 54.716981132075475,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 2.24,
+          "percentile": 40.0
+        },
+        "relative_strength": {
+          "stock_ret_pct": 55.44642857142856,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 68.96146157069525,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 22.38400335889798,
+          "percentile": 52.38095238095238
+        }
+      },
+      "turnaround_score": 16.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 51.7,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7603138425900536
+        },
+        "ma_breakout": {
+          "close": 16270.0,
+          "ma20": 16483.5,
+          "ma60": 12749.5,
+          "close_vs_ma60_pct": 27.612847562649517,
+          "ma20_vs_ma60_pct": 29.287423036197495
+        },
+        "short_term_breakout": {
+          "close": 16270.0,
+          "high60": 18010.0,
+          "pct_of_high60": 90.33870072182121
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -8.905286011365321,
+          "rs_prior10_pct": 17.543821937855864,
+          "benchmark": "sector:2072",
+          "accel_pct": -26.449107949221183
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -231670501.875,
+          "prior40_avg_krw": 404059176.625,
+          "ratio": -0.5733578527038607
+        }
+      },
+      "status": "watching",
+      "close": 16270,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 25204524070,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.2,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +55.4%로 업종지수보다 +69.0%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 162억원(유통시총의 4.2%)을 순매수했고, 그동안 주가는 +55.4%로 조용했습니다. 공매도잔고비중이 3개월 최고 2.58%에서 1.18%로 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +29.3% 위로 정배열이고, 종가는 60일 이평선을 +27.6% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 90%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "145020",
+      "name": "휴젤",
+      "tier": "pass",
+      "score": 60.6,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 64.8,
+        "short_covering": 22.2,
+        "pbr_low": 56.6,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 85.7
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.026842878120411
+        },
+        "accumulation": {
+          "net_buy_krw": 37310649250.0,
+          "intensity_pct": 1.5583934452434105,
+          "price_change_pct": 15.775401069518713
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.0,
+          "max_ratio_3m_pct": 0.1099853515625,
+          "pct_of_max": 0.0
+        },
+        "pbr_low": {
+          "pbr": 2.37,
+          "percentile": 43.39622641509434,
+          "sector_name": "제약",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 15.775401069518713,
+          "index_ret_pct": -10.70452412039542,
+          "excess_pct": 26.479925189914134,
+          "benchmark": "sector:2066"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 11.142945223302041,
+          "percentile": 14.285714285714286
+        }
+      },
+      "turnaround_score": 17.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 81.8,
+        "short_term_breakout": 52.7,
+        "relative_strength_accel": 14.4,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.5010169624115047
+        },
+        "ma_breakout": {
+          "close": 196000.0,
+          "ma20": 204845.0,
+          "ma60": 193360.0,
+          "close_vs_ma60_pct": 1.365328920148945,
+          "ma20_vs_ma60_pct": 5.939697972693422
+        },
+        "short_term_breakout": {
+          "close": 196000.0,
+          "high60": 216500.0,
+          "pct_of_high60": 90.5311778290993
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -8.513103540080468,
+          "rs_prior10_pct": -1.3947292849178616,
+          "benchmark": "sector:2066",
+          "accel_pct": -7.118374255162607
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -463928118.75,
+          "prior40_avg_krw": 932766231.25,
+          "ratio": -0.4973680470060435
+        }
+      },
+      "status": "watching",
+      "close": 196000,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 5662734000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.88,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -10.7%인데 이 종목은 +15.8%로 업종지수보다 +26.5%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 14%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 373억원(유통시총의 1.6%)을 순매수했고, 그동안 주가는 +15.8%로 조용했습니다. PBR이 2.37배로 최근 5년 밴드 하위 43% 구간입니다. 이 업종은 장부가치가 실질 가치를 충분히 반영하지 못할 수 있어 PBR 해석에 주의가 필요합니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +5.9% 위로 정배열이고, 종가는 60일 이평선을 +1.4% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 91%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "358570",
+      "name": "지아이이노베이션",
+      "tier": "pass",
+      "score": 60.5,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 8.7,
+        "accumulation": 60.9,
+        "short_covering": 49.8,
+        "pbr_low": 65.9,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 93.3
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.3684970140266168
+        },
+        "accumulation": {
+          "net_buy_krw": 8571742120.0,
+          "intensity_pct": 1.3296672740304452,
+          "price_change_pct": 33.211678832116796
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.52978515625,
+          "max_ratio_3m_pct": 1.25,
+          "pct_of_max": 42.3828125
+        },
+        "pbr_low": {
+          "pbr": 5.35,
+          "percentile": 34.146341463414636,
+          "sector_name": "일반서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 33.211678832116796,
+          "index_ret_pct": -7.628164075213395,
+          "excess_pct": 40.839842907330194,
+          "benchmark": "sector:2012"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 18.88694728295197,
+          "percentile": 6.666666666666667
+        }
+      },
+      "turnaround_score": 19.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 56.2,
+        "relative_strength_accel": 12.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.853122548674581
+        },
+        "ma_breakout": {
+          "close": 9990.0,
+          "ma20": 9947.0,
+          "ma60": 8336.333333333334,
+          "close_vs_ma60_pct": 19.836858730856882,
+          "ma20_vs_ma60_pct": 19.32104442400735
+        },
+        "short_term_breakout": {
+          "close": 9990.0,
+          "high60": 10950.0,
+          "pct_of_high60": 91.23287671232877
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -2.3228745705796916,
+          "rs_prior10_pct": 5.286534089402539,
+          "benchmark": "sector:2012",
+          "accel_pct": -7.609408659982231
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -430702373.125,
+          "prior40_avg_krw": 214293553.0,
+          "ratio": -2.0098708854997613
+        }
+      },
+      "status": "watching",
+      "close": 9990,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 7119788085,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.7,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -7.6%인데 이 종목은 +33.2%로 업종지수보다 +40.8%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 7%로 가격이 좁게 눌려 있습니다. PBR이 5.35배로 최근 5년 밴드 하위 34% 구간입니다. 9~48일 전(최근8일 제외) 기관·외국인이 86억원(유통시총의 1.3%)을 순매수했고, 그동안 주가는 +33.2%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +19.3% 위로 정배열이고, 종가는 60일 이평선을 +19.8% 돌파했습니다. 현재가가 최근 60일 박스권 고점의 91%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "086450",
+      "name": "DK센텔리안",
+      "tier": "pass",
+      "score": 60.3,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 26.1,
+        "accumulation": 87.4,
+        "short_covering": 15.1,
+        "pbr_low": 13.2,
+        "dividend_yield": 1.9,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 71.4
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.1629455187122462
+        },
+        "accumulation": {
+          "net_buy_krw": 60525509425.0,
+          "intensity_pct": 5.529584090687361,
+          "price_change_pct": 11.287128712871297
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.33984375,
+          "max_ratio_3m_pct": 1.5703125,
+          "pct_of_max": 85.3233830845771
+        },
+        "pbr_low": {
+          "pbr": 1.77,
+          "percentile": 86.79245283018868,
+          "sector_name": "제약",
+          "pbr_caution_sector": true,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.77,
+          "percentile": 1.8867924528301887
+        },
+        "relative_strength": {
+          "stock_ret_pct": 11.287128712871297,
+          "index_ret_pct": -10.70452412039542,
+          "excess_pct": 21.991652833266716,
+          "benchmark": "sector:2066"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 14.806551446142327,
+          "percentile": 28.571428571428573
+        }
+      },
+      "turnaround_score": 9.8,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 60.5,
+        "short_term_breakout": 26.1,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.6594973630553445
+        },
+        "ma_breakout": {
+          "close": 24200.0,
+          "ma20": 26535.0,
+          "ma60": 24922.5,
+          "close_vs_ma60_pct": -2.8989868592637174,
+          "ma20_vs_ma60_pct": 6.4700571772494735
+        },
+        "short_term_breakout": {
+          "close": 24200.0,
+          "high60": 28400.0,
+          "pct_of_high60": 85.2112676056338
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -10.353556949794651,
+          "rs_prior10_pct": 1.2447972844032318,
+          "benchmark": "sector:2066",
+          "accel_pct": -11.598354234197883
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -964089896.875,
+          "prior40_avg_krw": 1513137735.625,
+          "ratio": -0.6371461593856713
+        }
+      },
+      "status": "watching",
+      "close": 24200,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 9979596000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.5,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -10.7%인데 이 종목은 +11.3%로 업종지수보다 +22.0%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 605억원(유통시총의 5.5%)을 순매수했고, 그동안 주가는 +11.3%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 29%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +6.5% 위로 정배열이고, 종가는 60일 이평선을 -2.9% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "064260",
+      "name": "다날",
+      "tier": "pass",
+      "score": 60.1,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 87.0,
+        "accumulation": 69.6,
+        "short_covering": 3.5,
+        "pbr_low": 52.8,
+        "dividend_yield": null,
+        "relative_strength": 6.0,
+        "volatility_squeeze": 98.1
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.5788062352926319
+        },
+        "accumulation": {
+          "net_buy_krw": 2231296310.0,
+          "intensity_pct": 0.7392673070004457,
+          "price_change_pct": -0.12062726176115257
+        },
+        "short_covering": {
+          "current_ratio_pct": 5.640625,
+          "max_ratio_3m_pct": 5.80078125,
+          "pct_of_max": 97.23905723905723
+        },
+        "pbr_low": {
+          "pbr": 0.96,
+          "percentile": 47.16981132075472,
+          "sector_name": "IT 서비스",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": -0.12062726176115257,
+          "index_ret_pct": 17.48761522543425,
+          "excess_pct": -17.6082424871954,
+          "benchmark": "sector:2118"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 14.675067122673685,
+          "percentile": 1.9047619047619047
+        }
+      },
+      "turnaround_score": 33.6,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 100.0,
+        "ma_breakout": 74.4,
+        "short_term_breakout": 27.7,
+        "relative_strength_accel": 24.4,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 3.0537409668226982
+        },
+        "ma_breakout": {
+          "close": 3990.0,
+          "ma20": 4015.75,
+          "ma60": 3934.1666666666665,
+          "close_vs_ma60_pct": 1.4191908493963183,
+          "ma20_vs_ma60_pct": 2.073713196356708
+        },
+        "short_term_breakout": {
+          "close": 3990.0,
+          "high60": 4665.0,
+          "pct_of_high60": 85.53054662379421
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -8.095949583858598,
+          "rs_prior10_pct": -2.9739170332911735,
+          "benchmark": "sector:2118",
+          "accel_pct": -5.122032550567424
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": -657025663.125,
+          "prior40_avg_krw": 55782407.75,
+          "ratio": -11.778366865582276
+        }
+      },
+      "status": "confirmed_turnaround",
+      "close": 3990,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 3221725500,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 1.55,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": "바닥 신호(변동성 수축, 거래량 고갈)와 턴어라운드 신호(거래량 동반 상승, 이평선 돌파)가 동시에 확인됐습니다.",
+        "bottom": "볼린저밴드폭이 최근 구간 중 하위 2%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 거래량이 과거 120일 평균의 58%로 크게 줄었습니다. 9~48일 전(최근8일 제외) 기관·외국인이 22억원(유통시총의 0.7%)을 순매수했고, 그동안 주가는 -0.1%로 조용했습니다. PBR이 0.96배로 최근 5년 밴드 하위 47% 구간입니다.",
+        "turnaround": "최근 8일 거래량이 이전 40일 평균 대비 305%로 늘었습니다. 20일 이평선이 60일 이평선보다 +2.1% 위로 정배열이고, 종가는 60일 이평선을 +1.4% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "456010",
+      "name": "아이씨티케이",
+      "tier": "pass",
+      "score": 60.0,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 70.0,
+        "short_covering": 100.0,
+        "pbr_low": 37.9,
+        "dividend_yield": null,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 23.8
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.2037828830200485
+        },
+        "accumulation": {
+          "net_buy_krw": 35509127730.0,
+          "intensity_pct": 7.4605664126842965,
+          "price_change_pct": 58.08080808080809
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.52001953125,
+          "max_ratio_3m_pct": 3.16015625,
+          "pct_of_max": 16.455500618046973
+        },
+        "pbr_low": {
+          "pbr": 7.34,
+          "percentile": 62.06896551724138,
+          "sector_name": "전기전자",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 58.08080808080809,
+          "index_ret_pct": -13.515032999266685,
+          "excess_pct": 71.59584108007478,
+          "benchmark": "sector:2072"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 64.69680691780567,
+          "percentile": 76.19047619047619
+        }
+      },
+      "turnaround_score": 17.3,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 25.6,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 5.2,
+        "relative_strength_accel": 0.0,
+        "accumulation_accel": 0.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.384652320580415
+        },
+        "ma_breakout": {
+          "close": 32050.0,
+          "ma20": 32750.0,
+          "ma60": 23506.666666666668,
+          "close_vs_ma60_pct": 36.34429948950652,
+          "ma20_vs_ma60_pct": 39.322178105501976
+        },
+        "short_term_breakout": {
+          "close": 32050.0,
+          "high60": 39550.0,
+          "pct_of_high60": 81.03666245259166
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": -6.479876747658309,
+          "rs_prior10_pct": 92.37589963996248,
+          "benchmark": "sector:2072",
+          "accel_pct": -98.85577638762079
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 215726375.0,
+          "prior40_avg_krw": 887728193.25,
+          "ratio": 0.24300948943642214
+        }
+      },
+      "status": "watching",
+      "close": 32050,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 56990284400,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.09,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "공매도잔고비중이 3개월 최고 3.16%에서 0.52%로 줄었습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.5%인데 이 종목은 +58.1%로 업종지수보다 +71.6%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 355억원(유통시총의 7.5%)을 순매수했고, 그동안 주가는 +58.1%로 조용했습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +39.3% 위로 정배열이고, 종가는 60일 이평선을 +36.3% 돌파했습니다."
+      }
+    },
+    {
+      "ticker": "232140",
+      "name": "와이씨",
+      "tier": "watch",
+      "score": 59.9,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 26.1,
+        "accumulation": 91.3,
+        "short_covering": 4.7,
+        "pbr_low": 22.6,
+        "dividend_yield": null,
+        "relative_strength": 93.2,
+        "volatility_squeeze": 75.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.0812488919445995
+        },
+        "accumulation": {
+          "net_buy_krw": 32054823875.0,
+          "intensity_pct": 2.3621306656966836,
+          "price_change_pct": 2.2614840989399365
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.2900390625,
+          "max_ratio_3m_pct": 0.330078125,
+          "pct_of_max": 87.86982248520711
+        },
+        "pbr_low": {
+          "pbr": 3.37,
+          "percentile": 77.35849056603773,
+          "sector_name": "기계·장비",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.0,
+          "percentile": null
+        },
+        "relative_strength": {
+          "stock_ret_pct": 2.2614840989399365,
+          "index_ret_pct": -15.027943485086336,
+          "excess_pct": 17.289427584026274,
+          "benchmark": "sector:2070"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 30.568880098947186,
+          "percentile": 24.761904761904763
+        }
+      },
+      "turnaround_score": 63.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 2.5,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 56.2,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 1.037501460301796
+        },
+        "ma_breakout": {
+          "close": 16540.0,
+          "ma20": 15018.5,
+          "ma60": 14276.5,
+          "close_vs_ma60_pct": 15.854726298462507,
+          "ma20_vs_ma60_pct": 5.197352292228487
+        },
+        "short_term_breakout": {
+          "close": 16540.0,
+          "high60": 18130.0,
+          "pct_of_high60": 91.2300055157198
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 21.696479702910565,
+          "rs_prior10_pct": -14.317817920405895,
+          "benchmark": "sector:2070",
+          "accel_pct": 36.01429762331646
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 2344710821.875,
+          "prior40_avg_krw": 801370596.875,
+          "ratio": 2.925875782089288
+        }
+      },
+      "status": "watching",
+      "close": 16540,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 19185043720,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.26,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -15.0%인데 이 종목은 +2.3%로 업종지수보다 +17.3%p 선방했습니다. 9~48일 전(최근8일 제외) 기관·외국인이 321억원(유통시총의 2.4%)을 순매수했고, 그동안 주가는 +2.3%로 조용했습니다. 볼린저밴드폭이 최근 구간 중 하위 25%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +5.2% 위로 정배열이고, 종가는 60일 이평선을 +15.9% 돌파했습니다. 상대강도가 이전 10일 -14.3%p에서 최근 10일 +21.7%p로 +36.0%p 가속됐습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 293%로 매집이 강해졌습니다. 현재가가 최근 60일 박스권 고점의 91%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "281820",
+      "name": "케이씨텍",
+      "tier": "watch",
+      "score": 59.5,
+      "n_signals": 6,
+      "breakdown": {
+        "volume_dryness": 34.8,
+        "accumulation": 100.0,
+        "short_covering": 0.0,
+        "pbr_low": 1.9,
+        "dividend_yield": null,
+        "relative_strength": 81.6,
+        "volatility_squeeze": 76.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 1.1856039928253919
+        },
+        "accumulation": {
+          "net_buy_krw": 49312534800.0,
+          "intensity_pct": 2.1658265194539297,
+          "price_change_pct": -1.195219123505975
+        },
+        "short_covering": {
+          "current_ratio_pct": 1.5302734375,
+          "max_ratio_3m_pct": 1.5302734375,
+          "pct_of_max": 100.0
+        },
+        "pbr_low": {
+          "pbr": 3.45,
+          "percentile": 98.11320754716981,
+          "sector_name": "제조",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.49,
+          "percentile": 11.320754716981131
+        },
+        "relative_strength": {
+          "stock_ret_pct": -1.195219123505975,
+          "index_ret_pct": -13.816754542355525,
+          "excess_pct": 12.62153541884955,
+          "benchmark": "sector:1027"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 34.35533728916148,
+          "percentile": 23.80952380952381
+        }
+      },
+      "turnaround_score": 47.9,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 63.7,
+        "relative_strength_accel": 22.7,
+        "accumulation_accel": 100.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7487700827156172
+        },
+        "ma_breakout": {
+          "close": 115000.0,
+          "ma20": 102940.0,
+          "ma60": 92963.33333333333,
+          "close_vs_ma60_pct": 23.704686435512215,
+          "ma20_vs_ma60_pct": 10.731829753666327
+        },
+        "short_term_breakout": {
+          "close": 115000.0,
+          "high60": 124000.0,
+          "pct_of_high60": 92.74193548387096
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 15.721828985163121,
+          "rs_prior10_pct": 21.173711181120037,
+          "benchmark": "sector:1027",
+          "accel_pct": -5.451882195956914
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 3578977593.75,
+          "prior40_avg_krw": 1232813370.0,
+          "ratio": 2.9030976470915464
+        }
+      },
+      "status": "watching",
+      "close": 115000,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 24620580000,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.2,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 기관·외국인이 493억원(유통시총의 2.2%)을 순매수했고, 그동안 주가는 -1.2%로 조용했습니다. 9~48일 전(최근8일 제외) 업종지수는 -13.8%인데 이 종목은 -1.2%로 업종지수보다 +12.6%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 24%로 가격이 좁게 눌려 있습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +10.7% 위로 정배열이고, 종가는 60일 이평선을 +23.7% 돌파했습니다. 최근 8일 일평균 순매수가 이전 40일 평균의 290%로 매집이 강해졌습니다. 현재가가 최근 60일 박스권 고점의 93%까지 올라왔습니다."
+      }
+    },
+    {
+      "ticker": "008930",
+      "name": "한미사이언스",
+      "tier": "watch",
+      "score": 59.5,
+      "n_signals": 7,
+      "breakdown": {
+        "volume_dryness": 47.8,
+        "accumulation": 70.0,
+        "short_covering": 58.9,
+        "pbr_low": 9.4,
+        "dividend_yield": 20.8,
+        "relative_strength": 100.0,
+        "volatility_squeeze": 96.2
+      },
+      "raw": {
+        "volume_dryness": {
+          "ratio": 0.9504575298167618
+        },
+        "accumulation": {
+          "net_buy_krw": 63151135275.0,
+          "intensity_pct": 1.5517006189114806,
+          "price_change_pct": 26.23490669593853
+        },
+        "short_covering": {
+          "current_ratio_pct": 0.5498046875,
+          "max_ratio_3m_pct": 1.4296875,
+          "pct_of_max": 38.45628415300546
+        },
+        "pbr_low": {
+          "pbr": 4.27,
+          "percentile": 90.56603773584905,
+          "sector_name": "금융",
+          "pbr_caution_sector": false,
+          "capital_eroding": false
+        },
+        "dividend_yield": {
+          "div_pct": 0.5,
+          "percentile": 20.754716981132077
+        },
+        "relative_strength": {
+          "stock_ret_pct": 26.23490669593853,
+          "index_ret_pct": -3.6197729708357995,
+          "excess_pct": 29.85467966677433,
+          "benchmark": "sector:1021"
+        },
+        "volatility_squeeze": {
+          "bandwidth_pct": 15.191397862402326,
+          "percentile": 3.8095238095238093
+        }
+      },
+      "turnaround_score": 43.7,
+      "n_turnaround_signals": 7,
+      "turnaround_breakdown": {
+        "volume_surge": 0.0,
+        "ma_breakout": 100.0,
+        "short_term_breakout": 78.4,
+        "relative_strength_accel": 100.0,
+        "accumulation_accel": 14.0,
+        "rsi_reversal": 0.0,
+        "macd_cross": 0.0
+      },
+      "turnaround_raw": {
+        "volume_surge": {
+          "ratio": 0.7593874318429407
+        },
+        "ma_breakout": {
+          "close": 59900.0,
+          "ma20": 58630.0,
+          "ma60": 52779.166666666664,
+          "close_vs_ma60_pct": 13.491750217099554,
+          "ma20_vs_ma60_pct": 11.085497750059215
+        },
+        "short_term_breakout": {
+          "close": 59900.0,
+          "high60": 62600.0,
+          "pct_of_high60": 95.68690095846645
+        },
+        "relative_strength_accel": {
+          "rs_recent10_pct": 4.672715310896414,
+          "rs_prior10_pct": -6.672898591060705,
+          "benchmark": "sector:1021",
+          "accel_pct": 11.345613901957119
+        },
+        "accumulation_accel": {
+          "recent8_avg_krw": 1120424087.5,
+          "prior40_avg_krw": 1578778381.875,
+          "ratio": 0.7096778752248647
+        }
+      },
+      "status": "watching",
+      "close": 59900,
+      "split_suspected": false,
+      "liquidity": {
+        "avg_trading_value_krw": 10075120100,
+        "unstable_days_20d": 0,
+        "unstable": false,
+        "market_impact_pct": 0.5,
+        "market_impact_level": "low"
+      },
+      "explanation": {
+        "summary": null,
+        "bottom": "9~48일 전(최근8일 제외) 업종지수는 -3.6%인데 이 종목은 +26.2%로 업종지수보다 +29.9%p 선방했습니다. 볼린저밴드폭이 최근 구간 중 하위 4%로 가격이 좁게 눌려 있습니다. 9~48일 전(최근8일 제외) 기관·외국인이 632억원(유통시총의 1.6%)을 순매수했고, 그동안 주가는 +26.2%로 조용했습니다. 공매도잔고비중이 3개월 최고 1.43%에서 0.55%로 줄었습니다.",
+        "turnaround": "20일 이평선이 60일 이평선보다 +11.1% 위로 정배열이고, 종가는 60일 이평선을 +13.5% 돌파했습니다. 상대강도가 이전 10일 -6.7%p에서 최근 10일 +4.7%p로 +11.3%p 가속됐습니다. 현재가가 최근 60일 박스권 고점의 96%까지 올라왔습니다."
+      }
+    }
+  ]
 }
